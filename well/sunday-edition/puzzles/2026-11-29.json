@@ -1,0 +1,278 @@
+{
+ "v": 1,
+ "track": "weekly",
+ "date": "2026-11-29",
+ "size": 11,
+ "g": [
+  "ABOVE##PAR#",
+  "ROTOR##AGE#",
+  "COTTA##NETS",
+  "#TOE#SIGNAL",
+  "###DOWN#DIE",
+  "FLU#PEN#AND",
+  "LIT#EAST###",
+  "AMOUNT#ONE#",
+  "TIPS##CRAVE",
+  "#TIE##ASPEN",
+  "#SAD##BOARD"
+ ],
+ "a": [
+  [
+   "ABOVE",
+   "Overhead"
+  ],
+  [
+   "PAR",
+   "Expected score on a golf hole"
+  ],
+  [
+   "ROTOR",
+   "Spinning blades on a helicopter"
+  ],
+  [
+   "AGE",
+   "Number of birthdays"
+  ],
+  [
+   "COTTA",
+   "Terra ___, the clay of flowerpots"
+  ],
+  [
+   "NETS",
+   "Catches butterflies or fish"
+  ],
+  [
+   "TOE",
+   "The pinky is the smallest one"
+  ],
+  [
+   "SIGNAL",
+   "One of the \"more than 200\" flagged in a planet search by two amateur astronomers, per OpenAI's Nov. 24 post",
+   {
+    "src": "https://openai.com/index/searching-for-distant-planets-with-astra/"
+   }
+  ],
+  [
+   "DOWN",
+   "Opposite of up"
+  ],
+  [
+   "DIE",
+   "One of a pair of dice"
+  ],
+  [
+   "FLU",
+   "Winter bug with a yearly shot"
+  ],
+  [
+   "PEN",
+   "It runs on ink"
+  ],
+  [
+   "AND",
+   "Plus"
+  ],
+  [
+   "LIT",
+   "Switched on, as a lamp"
+  ],
+  [
+   "EAST",
+   "Where the sun comes up"
+  ],
+  [
+   "AMOUNT",
+   "How much"
+  ],
+  [
+   "ONE",
+   "Number before two"
+  ],
+  [
+   "TIPS",
+   "Money left for the server"
+  ],
+  [
+   "CRAVE",
+   "Want badly"
+  ],
+  [
+   "TIE",
+   "Even score"
+  ],
+  [
+   "ASPEN",
+   "Tree with trembling leaves"
+  ],
+  [
+   "SAD",
+   "Feeling blue"
+  ],
+  [
+   "BOARD",
+   "Nvidia's Nov. 23 release: \"The ___ reiterated that the committee's investigation will proceed to conclusion\"",
+   {
+    "src": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+   }
+  ]
+ ],
+ "d": [
+  [
+   "ARC",
+   "Curve of a rainbow"
+  ],
+  [
+   "FLAT",
+   "Like a pancake"
+  ],
+  [
+   "BOOT",
+   "Winter footwear"
+  ],
+  [
+   "LIMITS",
+   "A Nov. 22 essay on OpenAI's site proposes \"common ___, based on perplexity and other measurements,\" that developers commit to not crossing",
+   {
+    "src": "https://openai.com/index/perplexity-and-intelligence/"
+   }
+  ],
+  [
+   "OTTO",
+   "German first name that reads the same both ways"
+  ],
+  [
+   "UTOPIA",
+   "Perfect place found only in books"
+  ],
+  [
+   "VOTED",
+   "Nvidia's Nov. 23 release says its directors \"___ unanimously to reinstate\" the company's chief executive",
+   {
+    "src": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+   }
+  ],
+  [
+   "USED",
+   "Google DeepMind's Nov. 23 post: \"we ___ teams of Gemini 4 agents to improve well-known quantum algorithms\"",
+   {
+    "src": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+   }
+  ],
+  [
+   "ERA",
+   "Long stretch of history"
+  ],
+  [
+   "OPEN",
+   "Sign on a shop door"
+  ],
+  [
+   "SWEAT",
+   "What a hard workout brings"
+  ],
+  [
+   "INNS",
+   "Small country hotels"
+  ],
+  [
+   "CAB",
+   "Taxi"
+  ],
+  [
+   "PANG",
+   "Sudden twinge of hunger"
+  ],
+  [
+   "TORSO",
+   "Body minus head, arms and legs"
+  ],
+  [
+   "AGENDA",
+   "List for a meeting"
+  ],
+  [
+   "NAPA",
+   "California valley known for wine"
+  ],
+  [
+   "RETAIN",
+   "Anthropic's Nov. 23 release notes, on a new safeguards beta for enterprises: \"Anthropic doesn't ___ your prompts and responses\"",
+   {
+    "src": "https://platform.claude.com/docs/en/release-notes/overview"
+   }
+  ],
+  [
+   "EVER",
+   "Happily ___ after"
+  ],
+  [
+   "SLED",
+   "Ride down a snowy hill"
+  ],
+  [
+   "END",
+   "Finish"
+  ]
+ ],
+ "w": "BOARD",
+ "n": "This week the record was about who decides and what gets kept. A chipmaker's board voted its chief executive back in while its own inquiry continues, a lab put in writing what it will not retain, and an essay proposed limits that developers would hold in common. We read the release itself, and we keep each line next to its date.",
+ "sources": [
+  {
+   "title": "Nvidia's board reinstates its chief executive; its committee's investigation continues",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "Anthropic release notes: a safeguards beta for enterprises, and an older model set for retirement",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "date": "2026-11-23"
+  },
+  {
+   "title": "OpenAI: two amateur astronomers search public telescope data for planets",
+   "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+   "date": "2026-11-24"
+  },
+  {
+   "title": "An essay on OpenAI's site proposes common thresholds for developers",
+   "url": "https://openai.com/index/perplexity-and-intelligence/",
+   "date": "2026-11-22"
+  },
+  {
+   "title": "Google DeepMind: agent teams find faster quantum algorithms and prove each result",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "date": "2026-11-23"
+  }
+ ],
+ "coming": [
+  {
+   "date": "2026-11-30",
+   "end": "2026-12-04",
+   "text": "AWS re:Invent, the cloud company's yearly conference, runs in Las Vegas.",
+   "url": "https://aws.amazon.com/events/reinvent/faqs/"
+  },
+  {
+   "date": "2026-12-01",
+   "end": "2026-12-02",
+   "text": "Nvidia's chief executive, then its general counsel, sit for transcribed interviews with three House committees.",
+   "url": "https://foreignaffairs.house.gov/news/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "New prohibitions under the EU AI Act start to apply, covering AI systems that generate non-consensual sexual deepfakes and child sexual abuse material.",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Salesforce reports third quarter fiscal 2027 results after the market closes, with a broadcast at 5:00 p.m. ET.",
+   "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "The Senate Banking Committee holds a hearing on U.S. export controls at 10:00 a.m., with Nvidia's chief executive as the listed witness.",
+   "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+  }
+ ],
+ "checked": true,
+ "no": 9,
+ "cooked": "2026-11-29T16:50:56-0500"
+}
