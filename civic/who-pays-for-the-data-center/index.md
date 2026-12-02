@@ -10,15 +10,39 @@ Congress · Electric bills · December 1, 2026
 
 ## A bill headed to the President says data centers must pay the full cost of the power plants and lines built to serve them.
 
-The House passed it 249 to 176 on December 1. [2]
+The rule is one section, 3.5 percent of the text, of a much larger permitting and energy bill. The House passed the whole bill 249 to 176 on December 1. [1][2]
 
-The rule is one section of a larger permitting and energy bill, the Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347). [1]
+The bill is the Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347). [1]
 
 Posted December 2, 2026 · Not law until signed
 
 [Chart: Drawing of the rule in section 229. Power plants, power lines and substations built to serve one data center flow by a solid arrow to the data center's bill, which carries all of that cost. A dashed line to your home's bill stops short; on the home bill the line for the data center build-out reads $0, none of the cost.]
 
 Utilities recover what they build through customers’ rates. Under section 229(b), a data center’s share stays on its own bill. [1]
+
+One slice of a big bill
+
+### The data center rule is one section among ten parts
+
+3.5%
+
+This rule is 3.5 percent of the bill’s text: 2,438 of about 70,500 words. [1]
+
+[Chart: The whole bill as one column, divided to scale by the words in each of its ten parts, 70,451 words in all: Division A, Title I, National Environmental Policy Act of 1969, 14,250 words; Division A, Title II, Clean Water Act, 4,487 words; Division A, Title III, Endangered Species Act of 1973, 4,390 words; Division A, Title IV, Project Certainty, 4,698 words; Division A, Title V, Nuclear Energy Licensing, 1,537 words; Division A, Title VI, Other Environmental Matters, 3,093 words; Division B, Title I, Electric Transmission, 16,417 words; Division B, Title II, Energy Permitting, 14,585 words; Division B, Title III, Historic Preservation, 6,468 words; Division C, Survivor Justice Tax Prevention Act, 526 words. Inside Electric Transmission, a thin highlighted band marks Sec. 2107, Ratepayer protection, the data center rule: 2,438 words, 3.5 percent of the bill.]
+
+Each block is one part of the bill, drawn to scale by its word count, table of contents left out. [1]
+
+Also in the same bill
+
+### Also in the same bill
+
+- *Reviews* Environmental reviews get one-year and two-year deadlines. Sec. 1106 [1]
+- *Lawsuits* Filed within 150 days; courts may only send reviews back. Sec. 1110 [1]
+- *Clean water* States deny certificates only on clear and convincing evidence, within one year. Sec. 1202 [1]
+- *Wildlife* Consultations take 60 days, down from 90. Sec. 1302 [1]
+- *Permits* Permits granted to non-federal projects generally stay in effect. Sec. 1401 [1]
+- *Power lines* Federal regulators permit interstate lines of 230 kilovolts and up. Sec. 2101 [1]
+- *Taxes* Damages for sexual abuse, other than punitive, are not taxed as income. Sec. 3001 [1]
 
 Where it stands
 
@@ -29,9 +53,13 @@ Where it stands
 3. *Now* **President** Not signed as of Dec. 2, 2026 [4]
 4. **Law** Not yet
 
-[Chart: The two votes, one square per member voting. House, December 1, 2026: 249 filled squares for yes and 176 outlined squares for no. Senate, November 19, 2026: 62 filled for yes and 33 outlined for no. Squares are the same size in both.]
+How Congress voted
 
-One square per member voting. Not voting: 8 in the House, 5 in the Senate. [2][3]
+### Members voted on the whole bill
+
+[Chart: The two votes on the whole bill, one square per member voting. House, December 1, 2026: 249 filled squares for yes and 176 outlined squares for no. Senate, November 19, 2026: 62 filled for yes and 33 outlined for no. Squares are the same size in both.]
+
+One square per member voting. Each vote covered all ten parts; the data center rule is one section of them. Not voting: 8 in the House, 5 in the Senate. [2][3]
 
 What the section says
 
