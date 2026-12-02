@@ -1,0 +1,86 @@
+# Who pays for the data center
+
+> A bill headed to the President, H.R. 2347, says data centers must pay the full cost of the power plants and lines built to serve them, and that no part of that cost may go on any other customer's electric bill. The House passed it 249 to 176 on December 1, 2026. What the section says, who would apply it, and what it leaves to states and towns. Not law until signed.
+
+DNSC · From the public record
+
+Who pays for the data center · December 2, 2026 · Understanding the week, from the record
+
+Congress · Electric bills · December 1, 2026
+
+## A bill headed to the President says data centers must pay the full cost of the power plants and lines built to serve them.
+
+The House passed it 249 to 176 on December 1. [2]
+
+The rule is one section of a larger permitting and energy bill, the Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347). [1]
+
+Posted December 2, 2026 · Not law until signed
+
+[Chart: Drawing of the rule in section 229. Power plants, power lines and substations built to serve one data center flow by a solid arrow to the data center's bill, which carries all of that cost. A dashed line to your home's bill stops short; on the home bill the line for the data center build-out reads $0, none of the cost.]
+
+Utilities recover what they build through customers’ rates. Under section 229(b), a data center’s share stays on its own bill. [1]
+
+Where it stands
+
+### Where the bill stands
+
+1. **Senate** 62 to 33 · Nov. 19, 2026 [3]
+2. **House** 249 to 176 · Dec. 1, 2026 [2]
+3. *Now* **President** Not signed as of Dec. 2, 2026 [4]
+4. **Law** Not yet
+
+[Chart: The two votes, one square per member voting. House, December 1, 2026: 249 filled squares for yes and 176 outlined squares for no. Senate, November 19, 2026: 62 filled for yes and 33 outlined for no. Squares are the same size in both.]
+
+One square per member voting. Not voting: 8 in the House, 5 in the Senate. [2][3]
+
+What the section says
+
+### Three rules
+
+- **Other customers pay none of it.** “No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator.” Sec. 229(b)(1) [1]
+- **Money up front, before anything is built.** “Reasonable financial assurances or contributions” to cover the expected cost. Sec. 229(b)(4) [1]
+- **Leave early, keep paying.** Recovery continues if it ends its contract before the cost is paid. Sec. 229(b)(3) [1]
+
+Who would apply it
+
+### The states, a federal agency, and Ohio’s vote
+
+- States set retail rates and may charge data centers more. In Ohio: the Public Utilities Commission of Ohio. Sec. 229(c) to (e) [1][6]
+- 90 days for the Federal Energy Regulatory Commission to reprice interstate lines, once the bill is law. Sec. 2107(a)(3) [1]
+- 21 of 21 · Ohio data center ballot questions won by the limiting side, Nov. 3, 2026. [Every count](https://tools.dnsc.ai/civic/data-centers-on-the-ballot/) [7]
+
+What it does not settle
+
+### What it does not settle
+
+- *Siting* Left to states, towns and Tribes. The Energy Department “shall not make any recommendation.” Sec. 2117 [1]
+- *Old deals* Stand unless the state revises them. Sec. 229(f) [1]
+- *Law* Not signed as of December 2, 2026. [4]
+
+**The bill’s words, and plain ones**
+
+- **Congress’s stated policy**: Data centers should “bear the full cost of any electric service that they require and the full cost of any infrastructure built to serve them… so that such costs are not borne by other customers, including residential customers.” Sec. 2107(a)(1)(A) [1]
+- **Charging data centers more**: A state may charge a data center more than its cost and credit the extra to other customers. Sec. 229(b)(2), (c) [1]
+- **Help for towns**: On request, the Department of Energy would help state, local and Tribal governments check a project’s claims on power, water, jobs and tax breaks. Sec. 2117 [1]
+- **Data center**: The bill’s term is “computational load site”: buildings mostly full of computers for apps, artificial intelligence, cryptocurrency mining or other data center work. Computers that serve a factory or store on site are left out. Sec. 229(a)(4) [1]
+- **Incremental cost**: The costs a utility would have avoided if that one data center had never connected, including building and running power plants or batteries, long-distance lines and local lines. Sec. 229(a)(6) [1]
+- **Ratepayer**: Anyone who pays a utility’s rates, which is every household and business with an electric bill. The section is titled “Ratepayer protection.” [1]
+- **Federal Power Act**: The federal law over long-distance power lines and electricity sold wholesale across state lines. The bill adds this rule to it as a new section 229. [5]
+
+Sources
+
+1. U.S. Government Publishing Office, H.R. 2347, Engrossed Amendment as passed by the Senate, November 19, 2026, the “Bipartisan American Affordability and Jobs Act of 2026”: Sec. 2107, Ratepayer protection, which adds section 229 to the Federal Power Act, and Sec. 2117, Data Center Community Assistance Program, [govinfo.gov](https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm).
+2. Office of the Clerk, U.S. House of Representatives, roll call 332, December 1, 2026, “On Motion to Concur in the Senate Amendment,” 249 yeas, 176 nays, 8 not voting, [clerk.house.gov](https://clerk.house.gov/evs/2026/roll332.xml). The Clerk lists the vote under the bill’s original House title, the Survivor Justice Tax Prevention Act; the Senate replaced the bill’s whole text with the energy bill.
+3. U.S. Senate, roll call vote 270, November 19, 2026, “On Passage of the Bill H.R. 2347, as Amended,” 62 to 33, [senate.gov](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.xml).
+4. U.S. Government Publishing Office, bill status for H.R. 2347, updated December 2, 2026; the last action listed is the House vote of December 1, [govinfo.gov](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml).
+5. 16 U.S.C. 824(b)(1), Federal Power Act, as published by the Legal Information Institute, [law.cornell.edu](https://www.law.cornell.edu/uscode/text/16/824).
+6. Public Utilities Commission of Ohio, “About Us,” [puco.ohio.gov](https://puco.ohio.gov/about-us).
+7. DNSC, “Data centers on the ballot,” November 4, 2026, [tools.dnsc.ai](https://tools.dnsc.ai/civic/data-centers-on-the-ballot/).
+
+Built by **Dustin Nimmo**, founder of [DNSC](https://dnsc.ai) in West Chester, Ohio.
+
+Last verified Dec. 2, 2026, against the bill text and both roll calls. If a fact here is wrong, say so and it will be fixed and noted.
+
+---
+
+Source: https://tools.dnsc.ai/civic/who-pays-for-the-data-center/ · Generated from the page on Dec 2, 2026
