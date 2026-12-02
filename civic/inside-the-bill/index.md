@@ -1,6 +1,6 @@
 # Inside the bill
 
-> The permitting and energy bill headed to the President, H.R. 2347, has ten parts and about 70,500 words. Each part drawn to scale by its words, with what it does and what it means here, from the bill's text; how Congress voted on all ten at once, and how Ohio's members voted. The House passed it 249 to 176 on December 1, 2026. Not law until signed.
+> The Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347), a permitting and energy bill headed to the President, has ten parts and about 70,500 words. Each part drawn to scale by its words, with what it does and what it means here, from the bill's text; how Congress voted on all ten at once, and how Ohio's members voted. The House passed it 249 to 176 on December 1, 2026. Not law until signed.
 
 DNSC · From the public record
 
@@ -8,9 +8,9 @@ Inside the bill · December 2, 2026 · Understanding the week, from the record
 
 Congress · H.R. 2347 · December 1, 2026
 
-## The permitting and energy bill headed to the President has ten parts.
+## The Bipartisan American Affordability and Jobs Act of 2026, headed to the President, has ten parts.
 
-H.R. 2347 runs about 70,500 words. The House passed all of it at once, 249 to 176, on December 1, 2026. [1][2]
+H.R. 2347 is a permitting and energy bill of about 70,500 words. The House passed all of it at once, 249 to 176, on December 1, 2026. [1][2]
 
 Posted December 2, 2026 · Not law until signed
 
