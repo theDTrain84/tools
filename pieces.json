@@ -54,9 +54,9 @@
   },
   {
    "slug": "three-things-at-once",
-   "href": "stories/three-things-at-once/",
-   "title": "Three things are happening to our digital systems at the same time.",
-   "line": "Attacks. Rushed changes. Hidden dependencies. A living record of this fall's outages and attacks, built from what each operator said.",
+   "href": "stories/three-things-at-once/?v=20261202",
+   "title": "Attacks and outages on our digital systems are ongoing. This is the running record.",
+   "line": "A running record of cyberattacks and outages hitting the systems people use, newest first, from each operator's own words or a named outlet.",
    "type": "piece",
    "section": "stories",
    "topic": "Outages",
@@ -64,11 +64,12 @@
    "status": "live",
    "featured": true,
    "share": "assets/share/three-things-at-once.jpg",
-   "preview": "assets/previews/three-things-at-once.jpg",
+   "preview": "assets/previews/three-things-at-once.jpg?v=20261202",
    "related": [
     "php2shell",
     "who-guards-the-pipes"
-   ]
+   ],
+   "updated": "2026-12-02"
   },
   {
    "slug": "data-centers-on-the-ballot",
