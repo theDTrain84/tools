@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The room</title>
+<meta name="description" content="Three topics. A few words from everyone in the room, added together.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Public+Sans:wght@400;500;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* The room: three topics, a few words from each person, added together and drawn by how often they were said. Light only. One color per topic: cobalt, teal, plum. */
+:root{
+  --ground:#F4F6F9;--sheet:#ffffff;--ink:#171C22;--ink-2:#39424B;--ink-3:#5A636C;
+  --rule:#C1C9D1;--rule-2:#E2E6EB;--gold:#C9A24A;
+  --tech:#2457A8;--tech-1:#DCE6F7;--pol:#0F6E6E;--pol-1:#DDF0EE;--spi:#6B3FA0;--spi-1:#ECE4F6;
+  --face:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);background:var(--ground);font-family:var(--face);font-size:1.0625rem;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--tech);text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--tech);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 56px}
+.top{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;padding:10px 16px;border-bottom:1px solid rgba(127,127,127,.25);background:rgba(127,127,127,.06);color:var(--ink-3)}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.3rem,9vw,3.6rem);line-height:1;letter-spacing:-.02em;margin:28px 0 10px}
+h1 i{font-weight:600}
+.lede{font-size:1.15rem;color:var(--ink-2);margin:0 0 22px;max-width:34em}
+.card{background:var(--sheet);border:1px solid var(--rule-2);border-top:5px solid var(--c);border-radius:14px;padding:16px 16px 14px;margin:0 0 16px}
+.card[data-t=technology]{--c:var(--tech);--c1:var(--tech-1)}
+.card[data-t=politics]{--c:var(--pol);--c1:var(--pol-1)}
+.card[data-t=spirituality]{--c:var(--spi);--c1:var(--spi-1)}
+.card h2{font-family:var(--serif);font-weight:700;font-size:1.7rem;margin:0;color:var(--c);letter-spacing:-.01em}
+.card .ask{margin:2px 0 12px;color:var(--ink-3);font-size:.98rem}
+.count{float:right;font-family:var(--mono);font-size:12.5px;color:var(--ink-3);margin-top:10px}
+.count b{color:var(--c)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.chip{font:inherit;font-weight:500;font-size:1rem;padding:9px 14px;border-radius:999px;border:1.5px solid var(--rule);background:#fff;color:var(--ink);cursor:pointer;min-height:44px;transition:background .15s,border-color .15s,transform .1s}
+.chip:active{transform:scale(.97)}
+.chip[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+.chip.mine{border-style:dashed}
+.chip:disabled{opacity:.4;cursor:default}
+.own{display:flex;gap:8px}
+.own input{flex:1;min-width:0;font:inherit;font-size:16px;padding:11px 12px;border:1.5px solid var(--rule);border-radius:10px;background:#fff;color:var(--ink)}
+.own button{font:inherit;font-weight:700;padding:0 16px;border-radius:10px;border:1.5px solid var(--c);background:#fff;color:var(--c);cursor:pointer;min-height:46px}
+.go{display:block;width:100%;font:inherit;font-weight:800;font-size:1.2rem;padding:16px;border:0;border-radius:14px;background:var(--ink);color:#fff;cursor:pointer;margin-top:6px}
+.go:disabled{opacity:.45}
+.msg{min-height:1.4em;margin:10px 2px 0;color:var(--ink-3);font-size:.98rem}
+.msg.bad{color:#9A2C2C}
+/* the room view */
+.who{font-family:var(--mono);font-size:13px;color:var(--ink-3);margin:0 0 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.who b{color:var(--ink)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2E9E5B;margin-right:6px;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}.cloud span{transition:none}}
+.cloud{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;min-height:54px}
+.cloud span{font-family:var(--serif);font-weight:700;color:var(--c);line-height:1.05;transition:font-size .5s ease;display:inline-flex;align-items:baseline;gap:5px}
+.cloud span sup{font-family:var(--mono);font-weight:500;font-size:11.5px;color:var(--ink-3);vertical-align:top}
+.cloud span.one{color:var(--ink-2);font-weight:600}
+.cloud span.hid{opacity:.35;text-decoration:line-through}
+.cloud button{font:inherit;font-family:var(--mono);font-size:12px;border:1px solid var(--rule);background:#fff;border-radius:6px;padding:2px 7px;cursor:pointer;color:var(--ink-3)}
+.empty{color:var(--ink-3);font-size:.98rem}
+.switch{display:flex;gap:10px;margin:8px 0 22px}
+.switch button{font:inherit;font-weight:700;padding:11px 16px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;min-height:44px}
+.more{border-top:1px solid var(--rule);margin-top:28px;padding-top:18px}
+.more h3{font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:0 0 10px}
+.more a{display:block;background:var(--sheet);border:1px solid var(--rule-2);border-radius:12px;padding:14px 16px;margin:0 0 10px;text-decoration:none;color:var(--ink)}
+.more a b{display:block;font-family:var(--serif);font-size:1.25rem;color:var(--tech)}
+.more a span{color:var(--ink-3);font-size:.96rem}
+.fine{color:var(--ink-3);font-size:.86rem;margin-top:22px}
+[hidden]{display:none!important}
+</style></head>
+<body>
+<div class="top">DNSC · the room</div>
+<main class="wrap">
+
+<section id="write">
+  <h1>Three topics.<br><i>What comes to mind?</i></h1>
+  <p class="lede">Under each one, pick or write three to five. One or two words apiece. No names, nothing to sign.</p>
+  <div id="cards"></div>
+  <button class="go" id="send" type="button">Add mine to the room</button>
+  <p class="msg" id="msg" role="status"></p>
+  <p class="fine">Only the words are kept, added together with everyone else's.</p>
+</section>
+
+<section id="room" hidden>
+  <h1>The room.</h1>
+  <p class="who"><span><span class="dot"></span><b id="people">0</b> <span id="plabel">people</span> so far</span><span id="stamp"></span></p>
+  <div id="clouds"></div>
+  <div class="switch"><button type="button" id="edit">Change my words</button></div>
+  <div class="more">
+    <h3>While you are here</h3>
+    <a href="https://tools.dnsc.ai/stories/three-things-at-once/"><b>The running record</b><span>Attacks and outages on our digital systems, kept current.</span></a>
+    <a href="https://tools.dnsc.ai/recipes/morning-inbox/"><b>The morning inbox</b><span>A recipe for your email. You still send every one.</span></a>
+    <a href="https://tools.dnsc.ai/well/"><b>The Well</b><span>Games, rooms and stories for understanding the week.</span></a>
+  </div>
+</section>
+
+</main>
+<script>
+(function(){
+"use strict";
+var API = "https://room-words.dustin-nimmo.workers.dev";
+if((location.hostname==="localhost"||location.hostname==="127.0.0.1") && new URLSearchParams(location.search).get("api")) API = new URLSearchParams(location.search).get("api");
+var TOPICS = [
+  {id:"technology", name:"Technology", ask:"AI, phones, data, the systems we lean on."},
+  {id:"politics", name:"Politics", ask:"How we decide things together, and who decides."},
+  {id:"spirituality", name:"Spirituality", ask:"What forms us, and what we hold sacred."}
+];
+var SUGGEST = {
+  technology:["jobs", "data centers", "energy and water", "your data", "privacy", "who owns ai", "speed", "outages", "safety", "kids and ai", "screens", "ai at home"],
+  politics:["republicans", "democrats", "the election", "trump", "immigration", "data centers", "taxes", "big money", "school levies", "who decides", "local news", "my neighbors"],
+  spirituality:["connection", "formation", "rest", "fear", "hope", "belonging", "the church", "work and identity", "meaning", "loneliness", "creativity", "the soul"]
+};
+var MAX = 5, MIN = 3;
+var qs = new URLSearchParams(location.search);
+var ROOM = (qs.get("r") || "wilmington").toLowerCase();
+var KEY = qs.get("host") || "";
+var store = {
+  get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},
+  set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+};
+var device = store.get("room-device");
+if(!device){device = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2)+String(Date.now())); store.set("room-device",device);}
+var picked = {technology:[],politics:[],spirituality:[]};
+try{var saved = JSON.parse(store.get("room-words-"+ROOM)||"null"); if(saved) TOPICS.forEach(function(t){ if(Array.isArray(saved[t.id])) picked[t.id]=saved[t.id].slice(0,MAX); });}catch(e){}
+
+function el(tag, attrs, text){var n=document.createElement(tag); if(attrs) for(var k in attrs) n.setAttribute(k,attrs[k]); if(text!=null) n.textContent=text; return n;}
+function tidy(s){return String(s||"").toLowerCase().replace(/[^a-z0-9' \-]/g," ").replace(/\s+/g," ").trim().slice(0,24);}
+
+var cards = document.getElementById("cards");
+function drawCards(){
+  cards.textContent="";
+  TOPICS.forEach(function(t){
+    var card = el("div",{"class":"card","data-t":t.id});
+    var count = el("span",{"class":"count"}); card.appendChild(count);
+    card.appendChild(el("h2",null,t.name));
+    card.appendChild(el("p",{"class":"ask"},t.ask));
+    var chips = el("div",{"class":"chips"});
+    var all = SUGGEST[t.id].slice();
+    picked[t.id].forEach(function(w){ if(all.indexOf(w)<0) all.push(w); });
+    all.forEach(function(w){
+      var on = picked[t.id].indexOf(w)>=0;
+      var b = el("button",{"class":"chip"+(SUGGEST[t.id].indexOf(w)<0?" mine":""),"type":"button","aria-pressed":on?"true":"false"},w);
+      if(!on && picked[t.id].length>=MAX) b.disabled=true;
+      b.addEventListener("click",function(){
+        var i = picked[t.id].indexOf(w);
+        if(i>=0) picked[t.id].splice(i,1); else if(picked[t.id].length<MAX) picked[t.id].push(w);
+        drawCards();
+      });
+      chips.appendChild(b);
+    });
+    card.appendChild(chips);
+    var own = el("form",{"class":"own"});
+    var input = el("input",{"type":"text","maxlength":"24","placeholder":"your own word","aria-label":"Your own word for "+t.name,"autocomplete":"off","autocapitalize":"none"});
+    var add = el("button",{"type":"submit"},"Add");
+    own.appendChild(input); own.appendChild(add);
+    own.addEventListener("submit",function(ev){
+      ev.preventDefault();
+      var w = tidy(input.value);
+      if(w.length<2 || w.split(" ").length>3){ input.value=""; return; }
+      if(picked[t.id].indexOf(w)<0 && picked[t.id].length<MAX) picked[t.id].push(w);
+      drawCards();
+      var again = cards.querySelector('.card[data-t="'+t.id+'"] input'); if(again && picked[t.id].length<MAX) again.focus();
+    });
+    if(picked[t.id].length>=MAX){ input.disabled=true; add.disabled=true; input.placeholder="five is the limit"; }
+    card.appendChild(own);
+    count.innerHTML = "<b>"+picked[t.id].length+"</b> of "+MIN+" to "+MAX;
+    cards.appendChild(card);
+  });
+  store.set("room-words-"+ROOM, JSON.stringify(picked));
+}
+
+var msg = document.getElementById("msg"), sendBtn = document.getElementById("send");
+function say(text,bad){ msg.textContent=text||""; msg.className="msg"+(bad?" bad":""); }
+sendBtn.addEventListener("click",function(){
+  var short = TOPICS.filter(function(t){return picked[t.id].length<MIN;});
+  if(short.length){ var names=short.map(function(t){return t.name;}); say("A few more under "+(names.length>2?names.slice(0,-1).join(", ")+" and "+names[names.length-1]:names.join(" and "))+". Three each.",true); return; }
+  sendBtn.disabled=true; say("Adding yours.");
+  fetch(API+"/say",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({room:ROOM,device:device,words:picked})})
+    .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
+    .then(function(x){
+      sendBtn.disabled=false;
+      if(!x.ok){ say(x.j && x.j.error ? x.j.error : "That did not go through. Try once more.",true); return; }
+      say(""); store.set("room-sent-"+ROOM,"1"); showRoom(x.j);
+    })
+    .catch(function(){ sendBtn.disabled=false; say("No connection just now. Your words are saved on this phone. Try once more.",true); });
+});
+
+var writeView = document.getElementById("write"), roomView = document.getElementById("room"), clouds = document.getElementById("clouds");
+var timer = null;
+function size(n,max){ var lo=1.05, hi=3.1; if(max<=1) return 1.35; return lo + (hi-lo)*Math.sqrt((n-1)/(max-1)); }
+function drawRoom(data){
+  if(!data || !data.topics) return;
+  document.getElementById("people").textContent = data.people;
+  document.getElementById("plabel").textContent = data.people===1 ? "person" : "people";
+  var d = new Date(); document.getElementById("stamp").textContent = "updated "+d.toLocaleTimeString([], {hour:"numeric",minute:"2-digit",second:"2-digit"});
+  clouds.textContent="";
+  TOPICS.forEach(function(t){
+    var card = el("div",{"class":"card","data-t":t.id});
+    card.appendChild(el("h2",null,t.name));
+    var list = data.topics[t.id] || [];
+    var cloud = el("div",{"class":"cloud"});
+    if(!list.length) cloud.appendChild(el("span",{"class":"empty"},"Waiting for the first word."));
+    var max = list.reduce(function(m,x){return Math.max(m,x.n);},1);
+    list.slice(0,40).forEach(function(x){
+      var s = el("span",{"class":(x.n===1&&max>1?"one":"")+(x.hidden?" hid":"")});
+      s.style.fontSize = size(x.n,max).toFixed(2)+"rem";
+      s.appendChild(document.createTextNode(x.w));
+      if(x.n>1) s.appendChild(el("sup",null,String(x.n)));
+      if(data.host){
+        var b = el("button",{"type":"button","aria-label":(x.hidden?"Show ":"Hide ")+x.w}, x.hidden?"show":"hide");
+        b.addEventListener("click",function(){
+          fetch(API+"/hide",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({room:ROOM,key:KEY,word:x.w,show:!!x.hidden})})
+            .then(function(r){return r.json();}).then(function(j){ if(j && j.topics){ j.host=true; drawRoom(j); } }).catch(function(){});
+        });
+        s.appendChild(b);
+      }
+      cloud.appendChild(s);
+    });
+    card.appendChild(cloud);
+    clouds.appendChild(card);
+  });
+}
+function poll(){
+  fetch(API+"/room?r="+encodeURIComponent(ROOM)+(KEY?"&k="+encodeURIComponent(KEY):""))
+    .then(function(r){return r.json();}).then(drawRoom).catch(function(){});
+}
+function showRoom(first){
+  writeView.hidden=true; roomView.hidden=false; window.scrollTo(0,0);
+  if(first) drawRoom(first);
+  poll(); clearInterval(timer); timer=setInterval(function(){ if(!document.hidden) poll(); },4000);
+}
+document.getElementById("edit").addEventListener("click",function(){
+  clearInterval(timer); roomView.hidden=true; writeView.hidden=false; drawCards(); window.scrollTo(0,0);
+});
+document.addEventListener("visibilitychange",function(){ if(!document.hidden && !roomView.hidden) poll(); });
+
+drawCards();
+if(KEY || qs.get("view")==="room" || store.get("room-sent-"+ROOM)==="1") showRoom();
+if(KEY) document.getElementById("edit").parentNode.hidden = true;
+})();
+</script>
+</body></html>
