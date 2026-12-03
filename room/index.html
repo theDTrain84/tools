@@ -108,12 +108,12 @@ if((location.hostname==="localhost"||location.hostname==="127.0.0.1") && new URL
 var TOPICS = [
   {id:"technology", name:"Technology", ask:"AI, phones, data, the systems we lean on."},
   {id:"politics", name:"Politics", ask:"How we decide things together, and who decides."},
-  {id:"spirituality", name:"Spirituality", ask:"What forms us, and what we hold sacred."}
+  {id:"spirituality", name:"Community", ask:"What holds us together: faith, mental health, belonging, what we hold sacred."}
 ];
 var SUGGEST = {
   technology:["jobs", "data centers", "energy and water", "your data", "privacy", "who owns ai", "speed", "outages", "safety", "kids and ai", "screens", "ai at home"],
   politics:["republicans", "democrats", "the election", "trump", "immigration", "data centers", "taxes", "big money", "school levies", "who decides", "local news", "my neighbors"],
-  spirituality:["connection", "formation", "rest", "fear", "hope", "belonging", "the church", "work and identity", "meaning", "loneliness", "creativity", "the soul"]
+  spirituality:["mental health", "belonging", "loneliness", "faith", "the church", "family", "connection", "rest", "fear", "hope", "meaning", "the soul"]
 };
 var MAX = 5, MIN = 3;
 var qs = new URLSearchParams(location.search);
