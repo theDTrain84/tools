@@ -551,4 +551,4 @@ Last verified Oct 20, 2026. If a fact here is wrong, say so and it will be fixed
 
 ---
 
-Source: https://tools.dnsc.ai/civic/word-for-word-2026-10-20/ · Generated from the page on Nov 8, 2026
+Source: https://tools.dnsc.ai/civic/word-for-word-2026-10-20/ · Generated from the page on Dec 3, 2026

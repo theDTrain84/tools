@@ -70,12 +70,9 @@ The year's sky
 
 Full moons, showers, planets, eclipses, and the turning points of the year. Upcoming first.
 
-1. **Nov 13 · Mercury retrograde ends** (Astrology). Clear to proceed.
-2. **Nov 17 · Leonids** (Meteors). Usually 10 to 15 an hour. In 1966, thousands a minute for a few minutes. The Leonids storm on a 33-year cycle. The last storm was 2001. Patience is readiness.
-3. **Nov 24 · Beaver Supermoon, Kartik Purnima** (Full moon). A supermoon on Kartik Purnima, which celebrates Shiva's victory over Tripurasura. A moon of preparation, with a light hard to ignore.
-4. **Dec 13 · Geminids** (Meteors). Up to 150 an hour, in many colors. The best shower of winter. Most showers come from comets. The Geminids come from the asteroid 3200 Phaethon. Even rock, given time, becomes light.
-5. **Dec 21 · December solstice** (Solstice). The shortest day. Winter begins in the north. The darkest day is the moment the light starts back. That is physics, and it is theology.
-6. **Dec 24 · Cold Supermoon** (Full moon). Third supermoon of the year. The Cree call it the Frost Exploding Trees Moon. The Cold Moon rides highest and stays longest. The longest nights hold the most moonlight.
+1. **Dec 13 · Geminids** (Meteors). Up to 150 an hour, in many colors. The best shower of winter. Most showers come from comets. The Geminids come from the asteroid 3200 Phaethon. Even rock, given time, becomes light.
+2. **Dec 21 · December solstice** (Solstice). The shortest day. Winter begins in the north. The darkest day is the moment the light starts back. That is physics, and it is theology.
+3. **Dec 24 · Cold Supermoon** (Full moon). Third supermoon of the year. The Cree call it the Frost Exploding Trees Moon. The Cold Moon rides highest and stays longest. The longest nights hold the most moonlight.
 
 **Earlier in the year**
 
@@ -116,7 +113,10 @@ Full moons, showers, planets, eclipses, and the turning points of the year. Upco
 35. **Oct 26 · Hunter's Moon** (Full moon). Leaves falling, fields cleared, what remains in view. What becomes visible when you stop adding new things?
 36. **Oct 31 · Samhain** (Wheel of the year). The last cross-quarter festival of the year. A night to remember the dead. The boundary is thin tonight, and it is intimate. The ones you have lost are close.
 37. **Nov 4 · Taurid fireballs** (Meteors). About 5 an hour, known for bright fireballs. Two streams, one from an asteroid and one from a comet, meet in the same sky. Collaboration is built into the universe.
+38. **Nov 13 · Mercury retrograde ends** (Astrology). Clear to proceed.
+39. **Nov 17 · Leonids** (Meteors). Usually 10 to 15 an hour. In 1966, thousands a minute for a few minutes. The Leonids storm on a 33-year cycle. The last storm was 2001. Patience is readiness.
+40. **Nov 24 · Beaver Supermoon, Kartik Purnima** (Full moon). A supermoon on Kartik Purnima, which celebrates Shiva's victory over Tripurasura. A moon of preparation, with a light hard to ignore.
 
 ---
 
-Source: https://tools.dnsc.ai/well/lunar/ · Generated from the page on Nov 8, 2026
+Source: https://tools.dnsc.ai/well/lunar/ · Generated from the page on Dec 3, 2026

@@ -27,7 +27,7 @@ SRC = {
  'licking': ('Licking County Board of Elections, unofficial cumulative results, November 3, 2026 (PDF)', 'https://www.boe.ohio.gov/licking/c/elecres/20261103results.pdf'),
  'wyandot': ('Wyandot County Board of Elections, unofficial results, November 3, 2026 (scanned PDF)', 'https://www.boe.ohio.gov/wyandot/c/elecres/20261103results.pdf'),
  'adams': ('Adams County Board of Elections, unofficial results, November 3, 2026 (scanned PDF)', 'https://www.boe.ohio.gov/adams/c/elecres/20261103results.pdf'),
- 'clinton': ('Clinton County Board of Elections, unofficial cumulative results, November 3, 2026 (PDF)', 'https://www.boe.ohio.gov/clinton/c/elecres/20261103results.pdf'),
+ 'clinton': ('Clinton County Board of Elections, official canvass, summary report dated November 16, 2026 (PDF)', 'https://www.boe.ohio.gov/clinton/c/elecres/20261103results.pdf'),
  'delaware': ('Delaware County Board of Elections, unofficial summary report, November 3, 2026 (scanned PDF)', 'https://vote.delawarecountyohio.gov/wp-content/uploads/2026/11/Delawares-Unofficial-Summary-Report.pdf'),
  'lucas': ('Lucas County Board of Elections, results page', 'https://www.lucascountyohiovotes.gov/'),
  'franklin_oh': ('Franklin County Board of Elections, results page', 'https://vote.franklincountyohio.gov/'),
@@ -376,7 +376,7 @@ ts = shares(trenton); hs = shares(harwood)
 
 # ---------- page ----------
 TITLE = f'{n_total} data-center questions were on local ballots in ten states on November 3. Of the {n_res} with a count, voters took the side that limits data centers in {n_won}. Ohio had {len(oh)} of the questions, in {oh_places} places, and the limiting side won all {len(oh)}.'
-LEDE = f'The one exception was the City of Harwood, North Dakota, where a charter amendment requiring review of large industrial projects failed, {fmt(harwood["yes"])} to {fmt(harwood["no"])}. Two Maine towns, Brownfield and Freedom, had posted no count by Wednesday morning. Every count on this page is unofficial until the canvasses close.'
+LEDE = f'The one exception was the City of Harwood, North Dakota, where a charter amendment requiring review of large industrial projects failed, {fmt(harwood["yes"])} to {fmt(harwood["no"])}. Two Maine towns, Brownfield and Freedom, had posted no count by Wednesday morning. Counts on this page are the unofficial ones posted on November 4, except Wilmington&rsquo;s four, which are from Clinton County&rsquo;s official canvass.'
 OG_DESC = f'What a data center is and why a town votes on one; all {n_total} questions by state with the official count; Ohio&rsquo;s {len(oh)} in detail; the City of Trenton&rsquo;s Issue 17, the Supreme Court case that put it on the ballot, the annexation and the county moratorium; the four bills at the statehouse and the state&rsquo;s tax deal. Unofficial results.'
 
 page = f'''<!doctype html>
@@ -666,7 +666,7 @@ footer p.sm{{margin-top:8px;font-size:.92rem;color:var(--ink-3)}}
   <div class="ha">
     <p class="kick">Ten states &middot; {n_total} local ballot questions &middot; November 3, 2026</p>
     <h1>{n_total} data-center questions were on local ballots in ten states on November 3. Of the {n_res} with a count, <span class="g">voters took the side that limits data centers in {n_won}.</span> Ohio had {len(oh)} of the questions, in {oh_places} places, and the limiting side won all {len(oh)}.</h1>
-    <p class="lede">The one exception was the City of Harwood, North Dakota, where a charter amendment requiring review of large industrial projects failed, {fmt(harwood["yes"])} to {fmt(harwood["no"])}. {c("nd_sos","routefifty")} Two Maine towns, Brownfield and Freedom, had posted no count by Wednesday morning. {c("redbud")} The roster is Ballotpedia&rsquo;s 41 questions plus five Maine and Kansas towns added by a second tracker; the counts are the county and town sheets where this desk could reach them, and a tracker&rsquo;s read where it could not. {c("bp_roster","bp_news","redbud","railway")} Every count on this page is unofficial until the canvasses close.</p>
+    <p class="lede">The one exception was the City of Harwood, North Dakota, where a charter amendment requiring review of large industrial projects failed, {fmt(harwood["yes"])} to {fmt(harwood["no"])}. {c("nd_sos","routefifty")} Two Maine towns, Brownfield and Freedom, had posted no count by Wednesday morning. {c("redbud")} The roster is Ballotpedia&rsquo;s 41 questions plus five Maine and Kansas towns added by a second tracker; the counts are the county and town sheets where this desk could reach them, and a tracker&rsquo;s read where it could not. {c("bp_roster","bp_news","redbud","railway")} Counts on this page are the unofficial ones posted on November 4, except Wilmington&rsquo;s four, which are from Clinton County&rsquo;s official canvass.</p>
   </div>
   <figure class="tally rise">
     {waffle()}
@@ -676,7 +676,7 @@ footer p.sm{{margin-top:8px;font-size:.92rem;color:var(--ink-3)}}
   </figure>
   <div class="hb">
     <p class="cares">A data center is a building full of computers that stores and serves the internet&rsquo;s websites, apps and AI models, and it draws electricity and cooling water around the clock. The questions below asked a town or city whether to forbid one, cap its size, pause permits, require a public vote, keep or repeal a rezoning, or set terms on a tax break.</p>
-    <p class="stamp"><time datetime="2026-11-04">Posted November 4, 2026</time> &middot; Unofficial results; Ohio&rsquo;s canvass closes November 24</p>
+    <p class="stamp"><time datetime="2026-11-04">Posted November 4, 2026</time> &middot; Revised December 3, 2026, 8:25 AM: Wilmington&rsquo;s four counts now come from Clinton County&rsquo;s official canvass. Other counts are the unofficial ones posted November 4.</p>
   </div>
 </section>
 
@@ -828,7 +828,7 @@ footer p.sm{{margin-top:8px;font-size:.92rem;color:var(--ink-3)}}
   <ol class="src">
 __SOURCES__
   </ol>
-  <p class="tm">Results are unofficial until each county, town or state office certifies its canvass. The tally, the board and the dot plot are drawn for this story from the sources above; shares and margins are computed from the counts as posted. Rows marked tracker only carry a tracker&rsquo;s reading of a count whose official sheet this desk could not reach on November 4; the official page is linked on each so a reader can check it.</p>
+  <p class="tm">Results were unofficial when this was posted on November 4. Wilmington&rsquo;s four counts were replaced on December 3, 2026 with Clinton County&rsquo;s official canvass; the other counts have not been re-read since the canvasses closed. The tally, the board and the dot plot are drawn for this story from the sources above; shares and margins are computed from the counts as posted. Rows marked tracker only carry a tracker&rsquo;s reading of a count whose official sheet this desk could not reach on November 4; the official page is linked on each so a reader can check it.</p>
 </section>
 
 <footer>

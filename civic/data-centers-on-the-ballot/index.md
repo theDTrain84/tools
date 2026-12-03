@@ -10,7 +10,7 @@ Ten states · 46 local ballot questions · November 3, 2026
 
 ## 46 data-center questions were on local ballots in ten states on November 3. Of the 44 with a count, voters took the side that limits data centers in 43. Ohio had 21 of the questions, in 18 places, and the limiting side won all 21.
 
-The one exception was the City of Harwood, North Dakota, where a charter amendment requiring review of large industrial projects failed, 105 to 325. [1][2] Two Maine towns, Brownfield and Freedom, had posted no count by Wednesday morning. [3] The roster is Ballotpedia’s 41 questions plus five Maine and Kansas towns added by a second tracker; the counts are the county and town sheets where this desk could reach them, and a tracker’s read where it could not. [3][4][5][6] Every count on this page is unofficial until the canvasses close.
+The one exception was the City of Harwood, North Dakota, where a charter amendment requiring review of large industrial projects failed, 105 to 325. [1][2] Two Maine towns, Brownfield and Freedom, had posted no count by Wednesday morning. [3] The roster is Ballotpedia’s 41 questions plus five Maine and Kansas towns added by a second tracker; the counts are the county and town sheets where this desk could reach them, and a tracker’s read where it could not. [3][4][5][6] Counts on this page are the unofficial ones posted on November 4, except Wilmington’s four, which are from Clinton County’s official canvass.
 
 [Chart: Forty-six small squares in ten rows, one row per state. Forty-three are filled in for the side that limits data centers, one in North Dakota is filled in for the data-center side, and two in Maine are outlined with no count yet.]
 
@@ -22,7 +22,7 @@ limits won data-center side won no count yet
 
 A data center is a building full of computers that stores and serves the internet’s websites, apps and AI models, and it draws electricity and cooling water around the clock. The questions below asked a town or city whether to forbid one, cap its size, pause permits, require a public vote, keep or repeal a rezoning, or set terms on a tax break.
 
-Posted November 4, 2026 · Unofficial results; Ohio’s canvass closes November 24
+Posted November 4, 2026 · Revised December 3, 2026, 8:25 AM: Wilmington’s four counts now come from Clinton County’s official canvass. Other counts are the unofficial ones posted November 4.
 
 What the words mean
 
@@ -173,43 +173,43 @@ yes **330** no297 limiting side · 52.6% margin+33
 
 Limits data centers won
 
-**City of Wilmington, Ordinance O-26-04** Clinton County · final unofficial [24][official results page](https://www.boe.ohio.gov/clinton/c/elecres/20261103results.pdf)
+**City of Wilmington, Ordinance O-26-04** Clinton County · official canvass [24][official results page](https://www.boe.ohio.gov/clinton/c/elecres/20261103results.pdf)
 
 Rezoning referendumYes kept council’s rezoning of 65.29 acres at 1957 SR 730 from Rural Residential to Light Industrial for a data center project; no repealed it.
 
-[Interactive: Yes 20.4 percent, no 79.6 percent; the side that limits data centers took 79.6 percent, drawn by the page in your browser.]
+[Interactive: Yes 20.5 percent, no 79.5 percent; the side that limits data centers took 79.5 percent, drawn by the page in your browser.]
 
-yes739 no **2,885** limiting side · 79.6% margin+2,146
+yes754 no **2,932** limiting side · 79.5% margin+2,178
 
 Limits data centers won
 
-**City of Wilmington, Ordinance O-26-05** Clinton County · final unofficial [24][official results page](https://www.boe.ohio.gov/clinton/c/elecres/20261103results.pdf)
+**City of Wilmington, Ordinance O-26-05** Clinton County · official canvass [24][official results page](https://www.boe.ohio.gov/clinton/c/elecres/20261103results.pdf)
 
 Rezoning referendumYes kept council’s rezoning of 191.12 acres at McGuinn Road from Rural Residential to Light Industrial for a data center project; no repealed it.
 
-[Interactive: Yes 20.2 percent, no 79.8 percent; the side that limits data centers took 79.8 percent, drawn by the page in your browser.]
+[Interactive: Yes 20.3 percent, no 79.7 percent; the side that limits data centers took 79.7 percent, drawn by the page in your browser.]
 
-yes732 no **2,886** limiting side · 79.8% margin+2,154
+yes748 no **2,933** limiting side · 79.7% margin+2,185
 
 Limits data centers won
 
-**City of Wilmington, Ordinance O-26-06** Clinton County · final unofficial [24][official results page](https://www.boe.ohio.gov/clinton/c/elecres/20261103results.pdf)
+**City of Wilmington, Ordinance O-26-06** Clinton County · official canvass [24][official results page](https://www.boe.ohio.gov/clinton/c/elecres/20261103results.pdf)
 
 Rezoning referendumYes kept council’s rezoning of 119.373 acres at SR 730 from Rural Residential to Light Industrial for a data center project; no repealed it.
 
-[Interactive: Yes 20.0 percent, no 80.0 percent; the side that limits data centers took 80.0 percent, drawn by the page in your browser.]
+[Interactive: Yes 20.1 percent, no 79.9 percent; the side that limits data centers took 79.9 percent, drawn by the page in your browser.]
 
-yes724 no **2,887** limiting side · 80.0% margin+2,163
+yes739 no **2,935** limiting side · 79.9% margin+2,196
 
 Limits data centers won
 
-**City of Wilmington, Ordinance O-26-07** Clinton County · final unofficial [24][official results page](https://www.boe.ohio.gov/clinton/c/elecres/20261103results.pdf)
+**City of Wilmington, Ordinance O-26-07** Clinton County · official canvass [24][official results page](https://www.boe.ohio.gov/clinton/c/elecres/20261103results.pdf)
 
 Rezoning referendumYes kept council’s rezoning of 170.11 acres at US 68 South from Rural Residential to Light Industrial for a data center project; no repealed it.
 
 [Interactive: Yes 19.8 percent, no 80.2 percent; the side that limits data centers took 80.2 percent, drawn by the page in your browser.]
 
-yes716 no **2,909** limiting side · 80.2% margin+2,193
+yes731 no **2,957** limiting side · 80.2% margin+2,226
 
 Limits data centers won
 
@@ -550,10 +550,10 @@ One dot per place, set where the limiting side landed between 50 and 100 percent
 - **Village of Granville** Licking County · Ban [21] [Interactive: 82.4 percent for the side that limits data centers, drawn by the page in your browser.] yes (limits) **2,015** no429 share **82.4%** margin+1,586 Ballotpedia’s election-night table printed Granville inverted and partial, 205 yes to 938 no. The Licking County sheet reads 2,015 yes to 429 no. [4][21]
 - **Village of Ashville** Pickaway County · Agreement referendum tracker only [3][28] [Interactive: 81.6 percent for the side that limits data centers, drawn by the page in your browser.] no (limits) **1,469** yes331 share **81.6%** margin+1,138
 - **City of Wilmington, four rezoning referenda** Clinton County · Rezoning referendum [24] Council rezoned four parcels, 65.29 acres at 1957 SR 730, 191.12 acres at McGuinn Road, 119.373 acres at SR 730 and 170.11 acres at US 68 South, from Rural Residential to Light Industrial for a data center project. Petitioners put each ordinance to the voters. A yes vote kept the rezoning; a no vote repealed it. All four were repealed, each by about four to one. Ballotpedia’s election-night table appears to have coded the no side as yes for these four. [4][24]
-   - **Ordinance O-26-04** 65.29 acres at 1957 SR 730 · yes kept the rezoning, no repealed it [Interactive: 79.6 percent no, drawn by the page in your browser.] no (limits) **2,885** yes739 share **79.6%** margin+2,146
-   - **Ordinance O-26-05** 191.12 acres at McGuinn Road · yes kept the rezoning, no repealed it [Interactive: 79.8 percent no, drawn by the page in your browser.] no (limits) **2,886** yes732 share **79.8%** margin+2,154
-   - **Ordinance O-26-06** 119.373 acres at SR 730 · yes kept the rezoning, no repealed it [Interactive: 80.0 percent no, drawn by the page in your browser.] no (limits) **2,887** yes724 share **80.0%** margin+2,163
-   - **Ordinance O-26-07** 170.11 acres at US 68 South · yes kept the rezoning, no repealed it [Interactive: 80.2 percent no, drawn by the page in your browser.] no (limits) **2,909** yes716 share **80.2%** margin+2,193
+   - **Ordinance O-26-04** 65.29 acres at 1957 SR 730 · yes kept the rezoning, no repealed it [Interactive: 79.5 percent no, drawn by the page in your browser.] no (limits) **2,932** yes754 share **79.5%** margin+2,178
+   - **Ordinance O-26-05** 191.12 acres at McGuinn Road · yes kept the rezoning, no repealed it [Interactive: 79.7 percent no, drawn by the page in your browser.] no (limits) **2,933** yes748 share **79.7%** margin+2,185
+   - **Ordinance O-26-06** 119.373 acres at SR 730 · yes kept the rezoning, no repealed it [Interactive: 79.9 percent no, drawn by the page in your browser.] no (limits) **2,935** yes739 share **79.9%** margin+2,196
+   - **Ordinance O-26-07** 170.11 acres at US 68 South · yes kept the rezoning, no repealed it [Interactive: 80.2 percent no, drawn by the page in your browser.] no (limits) **2,957** yes731 share **80.2%** margin+2,226
 - **City of Trenton** Butler County · Issue 17 · Size cap [12] [Interactive: 79.7 percent for the side that limits data centers, drawn by the page in your browser.] yes (limits) **3,541** no903 share **79.7%** margin+2,638
 - **City of Sunbury** Delaware County · Size cap [16] [Interactive: 78.6 percent for the side that limits data centers, drawn by the page in your browser.] yes (limits) **2,809** no763 share **78.6%** margin+2,046
 - **City of Urbana** Champaign County · Ban [18] [Interactive: 77.3 percent for the side that limits data centers, drawn by the page in your browser.] yes (limits) **2,978** no877 share **77.3%** margin+2,101
@@ -680,7 +680,7 @@ Sources
 21. Licking County Board of Elections, unofficial cumulative results, November 3, 2026 (PDF), [boe.ohio.gov](https://www.boe.ohio.gov/licking/c/elecres/20261103results.pdf).
 22. Wyandot County Board of Elections, unofficial results, November 3, 2026 (scanned PDF), [boe.ohio.gov](https://www.boe.ohio.gov/wyandot/c/elecres/20261103results.pdf).
 23. Adams County Board of Elections, unofficial results, November 3, 2026 (scanned PDF), [boe.ohio.gov](https://www.boe.ohio.gov/adams/c/elecres/20261103results.pdf).
-24. Clinton County Board of Elections, unofficial cumulative results, November 3, 2026 (PDF), [boe.ohio.gov](https://www.boe.ohio.gov/clinton/c/elecres/20261103results.pdf).
+24. Clinton County Board of Elections, official canvass, summary report dated November 16, 2026 (PDF), [boe.ohio.gov](https://www.boe.ohio.gov/clinton/c/elecres/20261103results.pdf).
 25. Franklin County Board of Elections, results page, [vote.franklincountyohio.gov](https://vote.franklincountyohio.gov/).
 26. Lake County Board of Elections, election results page, [lakecountyohio.gov](https://www.lakecountyohio.gov/boe/election-results/).
 27. Huron County Board of Elections, unofficial canvass, November 3, 2026 (PDF), [huron.boe.ohio.gov](https://www.huron.boe.ohio.gov/wp-content/uploads/Huron-County-Unofficial-Canvass-11-3-2026.pdf).
@@ -725,7 +725,7 @@ Sources
 66. Ohio AI Summit, agenda, November 18, 2026, Columbus State Community College, [ohioaisummit.org](https://www.ohioaisummit.org/agenda).
 67. Ohio Revised Code 3505.32, canvass of election returns, [codes.ohio.gov](https://codes.ohio.gov/ohio-revised-code/section-3505.32).
 
-Results are unofficial until each county, town or state office certifies its canvass. The tally, the board and the dot plot are drawn for this story from the sources above; shares and margins are computed from the counts as posted. Rows marked tracker only carry a tracker’s reading of a count whose official sheet this desk could not reach on November 4; the official page is linked on each so a reader can check it.
+Results were unofficial when this was posted on November 4. Wilmington’s four counts were replaced on December 3, 2026 with Clinton County’s official canvass; the other counts have not been re-read since the canvasses closed. The tally, the board and the dot plot are drawn for this story from the sources above; shares and margins are computed from the counts as posted. Rows marked tracker only carry a tracker’s reading of a count whose official sheet this desk could not reach on November 4; the official page is linked on each so a reader can check it.
 
 Built by **Dustin Nimmo**, founder of [DNSC](https://dnsc.ai) in West Chester, Ohio.
 
@@ -733,4 +733,4 @@ Last verified Nov. 4, 2026, against the county and town results pages listed abo
 
 ---
 
-Source: https://tools.dnsc.ai/civic/data-centers-on-the-ballot/ · Generated from the page on Nov 8, 2026
+Source: https://tools.dnsc.ai/civic/data-centers-on-the-ballot/ · Generated from the page on Dec 3, 2026

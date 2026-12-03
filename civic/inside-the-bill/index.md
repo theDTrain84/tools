@@ -104,4 +104,4 @@ Last verified Dec. 2, 2026, against the bill text and both roll calls. If a fact
 
 ---
 
-Source: https://tools.dnsc.ai/civic/inside-the-bill/ · Generated from the page on Dec 2, 2026
+Source: https://tools.dnsc.ai/civic/inside-the-bill/ · Generated from the page on Dec 3, 2026

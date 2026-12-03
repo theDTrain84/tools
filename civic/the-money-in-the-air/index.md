@@ -769,4 +769,4 @@ Last verified October 23, 2026. If a fact here is wrong, say so and it will be f
 
 ---
 
-Source: https://tools.dnsc.ai/civic/the-money-in-the-air/ · Generated from the page on Nov 8, 2026
+Source: https://tools.dnsc.ai/civic/the-money-in-the-air/ · Generated from the page on Dec 3, 2026

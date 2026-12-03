@@ -488,4 +488,4 @@ Last verified Nov. 4, 2026, against the county boards’ election-night pages. I
 
 ---
 
-Source: https://tools.dnsc.ai/civic/school-levies-2026/ · Generated from the page on Nov 8, 2026
+Source: https://tools.dnsc.ai/civic/school-levies-2026/ · Generated from the page on Dec 3, 2026

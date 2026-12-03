@@ -594,4 +594,4 @@ Ohio taxes **35 percent** of a home's appraised value. West Chester Township hom
 
 ---
 
-Source: https://tools.dnsc.ai/follow-the-money/ · Generated from the page on Nov 8, 2026
+Source: https://tools.dnsc.ai/follow-the-money/ · Generated from the page on Dec 3, 2026

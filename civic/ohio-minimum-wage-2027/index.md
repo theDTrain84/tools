@@ -76,4 +76,4 @@ Last verified Dec. 2, 2026, against the state’s 2026 and 2027 posters. If a fa
 
 ---
 
-Source: https://tools.dnsc.ai/civic/ohio-minimum-wage-2027/ · Generated from the page on Dec 2, 2026
+Source: https://tools.dnsc.ai/civic/ohio-minimum-wage-2027/ · Generated from the page on Dec 3, 2026

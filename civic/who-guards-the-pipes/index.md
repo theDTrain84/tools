@@ -254,4 +254,4 @@ Last verified Oct. 27, 2026. If a fact here is wrong, say so and it will be fixe
 
 ---
 
-Source: https://tools.dnsc.ai/civic/who-guards-the-pipes/ · Generated from the page on Nov 8, 2026
+Source: https://tools.dnsc.ai/civic/who-guards-the-pipes/ · Generated from the page on Dec 3, 2026

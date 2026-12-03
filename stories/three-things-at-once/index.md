@@ -1,163 +1,667 @@
 # Three Things at Once
 
+> A running record of cyberattacks and outages hitting the digital systems people use, newest first, each from the operator's own words or a named outlet.
+
+**DNSC** Three things at once
+
+Updated December 2, 2026 · newest on top
+
 ## Attacks and outages on our digital systems are ongoing. This is the running record.
 
-**Updated December 2, 2026. Newest on top.**
+**61**
 
-### The record in four numbers
+incidents on the record
 
-- **61** incidents on the record
-- **23** added this week, since Monday, Nov 30
-- **25** hit government or critical infrastructure (government, hospitals, air travel, energy, water)
-- **5** describe AI used as the attacker's tool
+**23**
 
-### One dot per incident, by the week it began
+added this week, since Monday, Nov 30
 
-- Older (before Sept 28, reached the record late): 3
-- Week of Sep 28: 1
-- Week of Oct 5: 2
-- Week of Oct 12: 2
-- Week of Oct 19: 1
-- Week of Oct 26: 3
-- Week of Nov 2: 1
-- Week of Nov 9: 4
-- Week of Nov 16: 20
-- Week of Nov 23: 20
-- Week of Nov 30: 3
-- Not drawn: 1 undated line
+**25**
 
-Key: Attacks 35; Called a cyber incident, nothing more said 5; Rushed changes 6; Hidden dependencies 3; Cause not stated 12; AI as the attacker's tool 5.
+hit government or critical infrastructure government, hospitals, air travel, energy, water
+
+**5**
+
+describe AI used as the attacker's tool
+
+Each bar is drawn against all 61.
+
+One dot per incident, by the week it began
+
+Pentagon personnel records, Oct 2025 to July 2026 Boston Scientific, data taken May 7 to 12 Beth Israel Lahey Health, Aug 3 to 4; disclosed Oct 16
+
+**Older**
+
+Microsoft Azure, Sept 30
+
+**28**Sep
+
+Google Cloud Storage, Oct 8 to 9 Federal bankruptcy noticing center, from Oct 9
+
+**5**Oct
+
+Bazaarvoice, Oct 15 to 22 Check Point management servers, Oct 17 to Nov 2
+
+**12**
+
+Ohio Auditor of State, Oct 25
+
+**19**
+
+UNM Health, Oct 26 to 28 Federal Election Commission e-filing, Oct 26 to 27 Homeland Security staff records, Oct 28
+
+**26**
+
+Cleverbridge, from Nov 4
+
+**2**Nov
+
+Monadnock Community Hospital, New Hampshire, from Nov 9 Microsoft 365, Nov 12 to 13 Workday, Nov 13 to 14 FAA, nationwide ground stop, Nov 13
+
+**9**
+
+Algonquin Dam, Illinois, Nov 16 N-able, Nov 16 to 21 JPMorgan Chase, Nov 16 United Airlines, Nov 16 Navy Federal Credit Union app, Nov 16 to 17 Optimizely, Nov 16 NSA, its classified network, Nov 17 Apple: iCloud, App Store, Apple Pay, Nov 17 Marriott website and app sign in, Nov 17 Charles Schwab website, Nov 17 Cloudflare, Nov 17 Anthropic, Nov 17 Microsoft Azure API Management, Nov 18 to 19 Colorado's myColorado app, from Nov 18 European Commission, reported Nov 19 Cloudflare, Nov 19 Anthropic, Nov 19 The Container Store, Nov 20 Peninsula Energy, Wyoming, from Nov 20 Delta Air Lines, Nov 22
+
+**16**
+
+State Bar of Texas, filed Nov 23 Identity verification companies, letters sent week of Nov 23 Allstate, from Nov 23 Todoist, Nov 23 Turnitin, Nov 23 Chicago O'Hare, Nov 23 to 24 Switzerland's National Cyber Security Centre, published Nov 24 FinCEN, a Treasury bureau, Nov 24 CIA and the Director of National Intelligence's office, Nov 24 Waterbury Public Schools, Connecticut, from Nov 25 An open database of stolen logins, reported Nov 25 1Password, Nov 25 Cook County courts, Illinois, from Nov 26 easyDNS, Nov 26 Cook County, Illinois, mapping server, Thanksgiving weekend College Board, from Nov 27 Air Force Cloud One, reported Nov 27 SAP, Nov 27 pCloud Pass, Nov 27 A ransomware operator's working files, reported Nov 29
+
+**23**
+
+Retirement Systems of Alabama, Nov 30 The React2Keys campaign, reported Nov 30 OpenAI ChatGPT, Dec 1
+
+**30**
+
+- Attacks **35**
+- Called a cyber incident, nothing more said **5**
+- Rushed changes **6**
+- Hidden dependencies **3**
+- Cause not stated **12**
+- AI as the attacker's tool **5**
+
+Tap a dot to go to its entry. One undated line, attacks reported outside the United States, is not drawn.
 
 Cyberattacks, failed updates and outages, from the operator's own words or a named outlet. The newest sits on top, and the page grows as the record does.
 
-## Latest · added December 2, 2026
+Latest · added December 2, 2026
 
 ### Switzerland confirms its first cyberattacks carried out with AI agents.
 
-On November 24 the country's National Cyber Security Centre published its "first reports of cyberattacks against organisations in Switzerland in which the attack was carried out with the assistance of an AI agent." [80]
+On November 24 the country's National Cyber Security Centre published its "first reports of cyberattacks against organisations in Switzerland in which the attack was carried out with the assistance of an AI agent." 80
 
 - **2+** sectors hit. "Various organisations and operators of critical infrastructure across at least two sectors have been affected."
 - **All** known attacks got in. "In all cyberattacks known to the NCSC, the use of AI agents led to the successful compromise of the victim's IT systems."
 - **≈2×** AI agents reachable online. Their number "has almost doubled since October 2026."
 - **24 h** the agency's deadline for critical updates on internet-facing systems: "no later than 24 hours after release."
 
-What the agents do on their own, in the agency's words: search for vulnerabilities → select suitable attack tools → evaluate the results → plan and execute the next steps.
+What the agents do on their own, in the agency's words
 
-They exploit "standard or easily guessed passwords, as well as known vulnerabilities," and "often require only a fraction of the time a human would need." The agency also advises multi-factor authentication or passkeys on internal systems reachable from the internet. Among the agents it names is "ARTEX," the tool reported in the European Commission entry. [80]
+1. search for vulnerabilities
+2. select suitable attack tools
+3. evaluate the results
+4. plan and execute the next steps
+
+They exploit "standard or easily guessed passwords, as well as known vulnerabilities," and "often require only a fraction of the time a human would need." The agency also advises multi-factor authentication or passkeys on internal systems reachable from the internet. Among the agents it names is "ARTEX," the tool reported in the European Commission entry. 80
 
 National Cyber Security Centre, Switzerland, published November 24, 2026 · Mise read the agency's page
 
-## Since the last update
+### Since the last update, December 1: 8 new. Since November 27: 23. Since first posted November 18: 40.
 
-Since the last update, December 1: **8** new. Since November 27: **23**. Since first posted November 18: **40**.
+1. **8** Dec 2
+2. **15** Dec 1
+3. **14** Nov 27
+4. **3** Nov 19
+5. **21** Nov 18
 
-- Added December 2, 2026: 8
-- Added December 1, 2026: 15
-- Added November 27, 2026: 14
-- Added November 19, 2026: 3
-- First posted November 18, 2026: 21
+**How this page is kept.** An incident goes on only when the operator's own page or a named outlet carries it. Newest sits on top. Last updated December 2, 2026. How this was made
 
-**How this page is kept.** An incident goes on only when the operator's own page or a named outlet carries it. Newest sits on top. Last updated December 2, 2026.
+How to read the record
 
-## How to read the record: three things are happening to our digital systems at the same time.
+### Three things are happening to our digital systems at the same time.
 
-1. **Attacks.** Someone broke in or tried to. Some now run by machines. 35 on the record, plus 5 called a cyber incident.
-2. **Rushed changes.** A change to a system in use broke it. Change moving faster than coordination. 6 on the record.
-3. **Hidden dependencies.** Changes made without seeing what depends on them. 3 on the record.
+1. **Attacks.** Someone broke in or tried to. Some now run by machines. *35 on the record, plus 5 called a cyber incident*
+2. **Rushed changes.** A change to a system in use broke it. Change moving faster than coordination. *6 on the record*
+3. **Hidden dependencies.** Changes made without seeing what depends on them. *3 on the record*
 
 For anyone who runs technology, all three come back to coordination: who knew what was changing, who checked what it touched, and who was watching the door.
 
-**Where it started.** Seven failures in six days, November 12 to 17. Five began with a change to a system already running. None was called an attack by its operator, and no source ties a failure to an attack, to another failure, or to AI. Entries marked "cause not stated" stay that way until one is.
+**Where it started.** Seven failures in six days, November 12 to 17. Five began with a change to a system already running. None was called an attack by its operator, and no source ties a failure to an attack, to another failure, or to AI. Grey dots mark entries whose cause is not stated; they stay grey until one is.
 
-## The record, newest first
+### The record, newest first
 
-### Added December 2, 2026 (8)
+A choice (Show): All 61, Attacks 40, AI as tool 5, Government and critical 25, Changes and dependencies 9, Cause not stated 12.
 
-- **OpenAI ChatGPT, Dec 1.** Paid ChatGPT users hit errors starting conversations for about an hour and a quarter in the evening, Eastern time, until a mitigation took hold. OpenAI gave no cause. *Cause not stated; operator status page* [89]
-- **Retirement Systems of Alabama, Nov 30.** A flood of failed logins tripped the pension system's safeguards, locked out thousands of members and took the member portal offline until the next afternoon. The agency says member information appears safe and funds cannot be moved through the portal. *Attack; RSA statement, via Yellowhammer News and WSFA* [83, 84]
-- **Cook County, Illinois, mapping server, Thanksgiving weekend.** A county mapping server used by the Assessor's Office and other agencies went down in what a county spokesperson called a "separate, isolated cyberattack," apart from the court outage, with no recovery date given. *Attack; county spokesperson, via ABC7 Chicago* [81]
-- **Waterbury Public Schools, Connecticut, from Nov 25.** Attackers got into about 1,500 school employee accounts before the district shut its systems down, and the mayor called it "an attempt to create a ransomware situation." Phones were disrupted and meals went back to paper when classes resumed. *Attack; the mayor and superintendent, via FOX61* [82]
-- **Switzerland's National Cyber Security Centre, published Nov 24.** Its "first reports of cyberattacks against organisations in Switzerland in which the attack was carried out with the assistance of an AI agent." "In all cyberattacks known to the NCSC, the use of AI agents led to the successful compromise of the victim's IT systems." *Attack · AI as the attacker's tool; Mise read the agency's page* [80]
-- **State Bar of Texas, filed Nov 23.** A breach of the Bar's vendor-run continuing education site exposed names and financial information of about 3,439 Texas customers. A separate incident has kept the main Bar website offline, and the Bar says it has no evidence that one touched data. *Cause not stated; State Bar statement and Texas AG filing, via KPRC 2* [85]
-- **Identity verification companies, letters sent week of Nov 23.** Six members of Congress pressed five ID verification firms after an identity theft service called Nexus sold more than 150 million American driver's licenses, data the lawmakers say was taken over months from a breach at a "major identity verification company." The FBI is investigating; the breached company is unnamed. *Attack; congressional press release, with CyberScoop* [86, 87]
-- **Beth Israel Lahey Health, Aug 3 to 4; disclosed Oct 16.** After a phishing incident, someone got into a staff account and copied files that the hospital system says were mostly governance and budget materials, which may include high-level patient care cost summaries. Operations and the health record system were not affected, and the review is ongoing. *Attack; company notice* [88]
+#### Added December 2, 2026 8 entries New since your last visit
 
-### Added December 1, 2026 (15)
+Dec 1
 
-- **The React2Keys campaign, reported Nov 30.** Researchers at the security firm CloudSEK described a campaign that, in the outlet's words, "stole more than 50,000 credentials from at least 19,000 hosts at 400 organizations." The attacker used AI services to test the stolen keys and rank them by value, the researchers say. *Attack · AI as the attacker's tool; reported, BleepingComputer* [77]
-- **A ransomware operator's working files, reported Nov 29.** CloudSEK studied a server left exposed by an operator working with the Rhysida ransomware group and found an AI coding agent "embedded in day-to-day ransomware operations, handling reconnaissance, tooling and session continuity, while a human operator directs targets and approves sensitive actions." *Attack · AI as the attacker's tool; Mise read the research firm's report* [78]
-- **College Board, from Nov 27.** Someone got into the systems people use to create accounts and submit the CSS Profile financial aid form, and saw basic account information for some users. In its words: "Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide." New accounts cannot be created and the CSS Profile is unavailable. *Attack · AI as the attacker's tool; Mise read the organization's page* [65]
-- **Air Force Cloud One, reported Nov 27.** Hackers breached Cloud One, the Air Force's main cloud computing platform, Reuters reported, citing people familiar with the matter. Reuters could not establish who did it, how far it went or whether data was taken. *Attack; reported, Reuters in Military Times* [66]
-- **SAP, Nov 27.** The German business software company acted after detecting suspicious activity in its own systems: "Based on our investigation to date, we have found no evidence of unauthorized access to customer business data." Der Spiegel reported a cyberattack; SAP has not confirmed that report. *Called a cyber incident; reported, BleepingComputer* [73]
-- **pCloud Pass, Nov 27.** The cloud storage company confirmed an attack on its password manager: "a small number of pCloud Pass user email addresses were exposed and login attempts were made." It says stored passwords were not compromised. *Attack; reported, BleepingComputer* [75]
-- **Cook County courts, Illinois, from Nov 26.** The circuit court clerk's office in Cook County, which includes Chicago, moved to paper only operations on Nov 30 after a cybersecurity incident. Filings must be made in person; officials say personal information has not been compromised. *Called a cyber incident; reported, ABC7 Chicago* [68]
-- **easyDNS, Nov 26.** The domain name company "became aware of unauthorized login to our AWS account," then found "that the breach went beyond the AWS keys." Names, email addresses, phone numbers and limited billing data may be exposed. *Attack; Mise read the company's post* [74]
-- **An open database of stolen logins, reported Nov 25.** A security researcher found about 2 billion login records in a database that needed no password to open. The owner is unknown; public access was restricted several days after he told the hosting provider. *Called a cyber incident; reported, Malwarebytes* [79]
-- **Allstate, from Nov 23.** The insurer's website, app and internal systems went down. A week later customer logins worked again, and the outlet wrote: "Allstate has yet to offer a public statement about the outage's cause". *Cause not stated; reported, TechCrunch* [67]
-- **Microsoft Azure API Management, Nov 18 to 19.** Microsoft told customers a flaw meant "an unauthorized party could have used the issue to access secrets stored in Azure API Management Classic instances," and fixed it the next day. Norway's National Security Authority linked the flaw to attacks on Norwegian energy companies, including Equinor. *Attack; reported, BleepingComputer* [72]
-- **Algonquin Dam, Illinois, Nov 16.** State natural resources staff found an "apparent" attempt at unauthorized access at the dam on the Fox River. Officials "took immediate action to keep the dam secure and fully operational." *Attack; reported, Northwest Herald* [69]
-- **Bazaarvoice, Oct 15 to 22.** Hackers got into the systems of the Austin company that runs product reviews for retailers, the German drugstore chain dm told its customers. Names, email addresses, order numbers and order values may have been taken. *Attack; reported, BleepingComputer* [76]
-- **Boston Scientific, data taken May 7 to 12.** Attackers used phone calls that trick people into giving up their logins to reach some of the medical device maker's cloud business applications. For a limited number of people the data may include a Social Security number or financial account information; the page gives no count. *Attack; Mise read the company's page* [70]
-- **Pentagon personnel records, Oct 2025 to July 2026.** Unauthorized users got into files on a Defense Manpower Data Center server holding unencrypted personal information, including Social Security numbers, a notification letter says. An older event that reached the record late. *Attack; reported, Military Times* [71]
+##### OpenAI ChatGPT
 
-### Added November 27, 2026 (14)
+Paid ChatGPT users hit errors starting conversations for about an hour and a quarter in the evening, Eastern time, until a mitigation took hold. OpenAI gave no cause.
 
-- **1Password, Nov 25.** An attacker got into an employee's work GitHub account, copied private source code and downloaded names and email addresses for some users. "At no time were customer vault contents accessed by, or available to, the attacker." *Attack; Mise read the company's post* [51]
-- **FinCEN, a Treasury bureau, Nov 24.** It said "an unauthorized party gained access to a limited subset of its systems" and took some systems offline as a precaution. Its filing website stayed up. *Attack; reported, CyberScoop* [54]
-- **CIA and the Director of National Intelligence's office, Nov 24.** The two agencies found a breach of an unclassified system used to analyze public information. A source: "The hack did not involve our classified networks or classified information." *Attack; reported, CyberScoop* [55]
-- **Todoist, Nov 23.** An attacker used a stolen credential to reach production systems and downloaded email addresses and password hashes for about 6 percent of users. *Attack; Mise read the company's post* [52]
-- **Turnitin, Nov 23.** The plagiarism checker disclosed unauthorized activity on some customer-facing systems: "We can confirm our systems are fully operational and safe to use". It did not say whether any data was accessed. *Attack; reported, SecurityWeek* [58]
-- **Chicago O'Hare, Nov 23 to 24.** The FAA held some flights for staffing constraints on Nov 23. On Nov 24 the ground radar that tracks planes and vehicles on runways went out, and flights were held from 1:15 p.m. until shortly after 4 p.m. local time. *Cause not stated; reported, AeroTime* [64]
-- **Delta Air Lines, Nov 22.** The system that works out each flight's weight and balance went down; the FAA briefly stopped Atlanta bound Delta flights and at least 3,500 were reportedly delayed. The FAA: "These delays are not related to any FAA air traffic systems." *Cause not stated; reported, Fox News* [63]
-- **The Container Store, Nov 20.** The retailer stopped taking online orders after suspicious activity, "to protect its customer information and its systems." It is back online and calls it a cybersecurity incident. *Called a cyber incident; reported, Retail Dive* [61]
-- **Peninsula Energy, Wyoming, from Nov 20.** A cyber incident hit the systems that run the company's uranium plant and wellfield. Operations stay suspended until recovery checks are done. *Called a cyber incident; reported, Discovery Alert* [62]
-- **Colorado's myColorado app, from Nov 18.** The state shut the app down after officials found "an unauthorized user had accessed data". The personal data of 50,000 to 150,000 people may be affected. *Attack; reported, The Colorado Sun* [57]
-- **N-able, Nov 16 to 21.** The company shut off the control panel for its hosted email filtering on Nov 16, confirmed an attack two days later and restored access Nov 21. *Attack; reported, SecurityWeek* [59]
-- **Cleverbridge, from Nov 4.** "A third party copied a limited amount of personal data stored on our platform, including a small amount of payment card data." It began telling people Nov 20. *Attack; Mise read the company's post* [53]
-- **Homeland Security staff records, Oct 28.** A hacker published names, job titles and work contact details for more than 40,000 people who work for the department, including border and immigration agents. *Attack; reported, TechCrunch* [56]
-- **Check Point management servers, Oct 17 to Nov 2.** Attackers pulled data from 24 already compromised security management servers at 22 organizations, using "a previously disclosed vulnerability with patches already available". *Attack; reported, The Hacker News* [60]
+Cause not stated operator status page · 89
 
-### Added November 19, 2026 (3)
+Nov 30
 
-- **European Commission, reported Nov 19.** Attackers using ARTEX, a publicly available AI security testing tool, hit internal systems; staff pay and medical reimbursement were offline for more than ten days, The Register reported, citing Politico. The Commission called it "a detected cyber campaign" and has not said the tool was AI. *Attack · AI as the attacker's tool; reported, The Register* [50]
-- **Cloudflare, Nov 19.** A software release broke sign in for some apps behind Cloudflare; it "removed the sub claim from service token JWTs, which can cause authentication failures." Reversed after about two hours, 1:48 to 3:56 a.m. Eastern. *Rushed change; Mise read the status page* [48]
-- **Anthropic, Nov 19.** Elevated errors on two Claude models, including the one Mise runs on, for fifteen minutes. No cause stated. *Cause not stated; Mise read the status page* [49]
+##### Retirement Systems of Alabama
 
-### First posted November 18, 2026 (21)
+A flood of failed logins tripped the pension system's safeguards, locked out thousands of members and took the member portal offline until the next afternoon. The agency says member information appears safe and funds cannot be moved through the portal.
 
-- **NSA, its classified network, Nov 17.** The NSA: "temporary degradation during scheduled routine maintenance." The Director of National Intelligence said a security patch "caused some of these systems to not come back up," and the campus closed to most employees. As of Nov 17, restoration "ongoing but not yet complete," per a source. *Rushed change; reported, CNN* [37]
-- **Apple: iCloud, App Store, Apple Pay, Nov 17.** Sign in, purchases and iPhone activation failed for many users. Apple: "An internal update caused some outages this morning." A separate Stocks app outage followed on Nov 18, 7:52 a.m. to 2:55 p.m. Eastern; no cause given. *Rushed change; reported, 9to5Mac* [13, 40, 47]
-- **Marriott website and app sign in, Nov 17.** A technical issue, resolved. Marriott: "Our review found no indication that the disruption was cybersecurity-related." *Cause not stated; reported, via Skift*
-- **Charles Schwab website, Nov 17.** A spokesperson: "A brief webpage loading issue has been resolved." No cause given. *Cause not stated; reported, Business Insider*
-- **Cloudflare, Nov 17.** Two incidents on its status page, Durable Objects and "R2 elevated errors and timeouts for requests from South America," both resolved. No cause stated. *Cause not stated; Muse: verified on the status page*
-- **Anthropic, Nov 17.** Sign in with Apple failed on claude.ai and the Claude iOS app; resolved. No cause stated. *Cause not stated; Muse: verified on the status page*
-- **JPMorgan Chase, Nov 16.** Online banking, branches and Zelle failed from about 11:30 a.m. to 6:30 p.m. Eastern. Chase: "a software bug in an on-premise hardware system," "not cyber-related." Reported Nov 17: an FBI official traced it to a software release by Chase, and Chase said the bug reached other banks. *Hidden dependency; Chase statement, reported* [10, 39]
-- **United Airlines, Nov 16.** Flights held systemwide. United: a "technology issue," with "no indication" it was cybersecurity related. FlightAware recorded 418 delayed United flights. What failed is not stated. *Cause not stated; United statement, reported* [11, 39]
-- **Navy Federal Credit Union app, Nov 16 to 17.** The app failed. No cause given. *Cause not stated; reported*
-- **Optimizely, Nov 16.** A compromise of its web experimentation product, used to run tests on other companies' websites. At least 178 organizations were affected, as reported by The Register. *Attack; second check: status page and The Register opened*
-- **Workday, Nov 13 to 14.** Staff at affected employers could not log in, clock in or request time off. During a recovery test, "tenanted services within the DR Site unexpectedly connected to Production databases." Restored Nov 14 at 11 a.m. As of Nov 18, no post incident report. *Hidden dependency; customer notice, as quoted in coverage* [9]
-- **FAA, nationwide ground stop, Nov 13.** A contractor's router, installed during copper to fiber work in El Dorado, Ark., flooded the air traffic network and 17 of 22 centers became unstable. Every U.S. departure was held 4 hours 40 minutes; about 12,000 flights did not operate. Root cause under FAA and FBI review. *Hidden dependency; officials, as reported* [6]
-- **Microsoft 365, Nov 12 to 13.** Email, Teams and other apps were down about 24 hours in more than 70 countries. A defect shipped in July, then a traffic shift and a 14% capacity cut; automatic failover made it worse. Microsoft: "not related to cyber or AI / agents." A final report was due about Nov 20. **Update, December 2, 2026.** Microsoft's final report is out, as reported by The Register on November 23, confirming the earlier finding of "a July code change, combined with a failover and reduced capacity." The Register also reports that consumer messages to mailboxes inactive for more than 30 days "still expired, generating non-delivery reports." [92] *Rushed change; Microsoft's preliminary cause, reported* [5]
-- **Monadnock Community Hospital, New Hampshire, from Nov 9.** Phones and systems went down Nov 9; on Nov 16 the hospital confirmed a "cyber incident." Ambulances were diverted and some major elective surgeries cancelled through Nov 23. *Attack; second check: local paper and the hospital's site opened*
-- **UNM Health, Oct 26 to 28.** New Mexico's only Level I trauma center diverted ambulances for 2 hours and cancelled clinics and surgeries. UNM: a cyberattack on "end user devices." *Attack; reported, Help Net Security* [28]
-- **Federal Election Commission e-filing, Oct 26 to 27.** Spending reports were blocked a week before the midterms. An FEC email, per Reuters: "a bad actor attempting to breach FEC systems." *Attack; reported, Reuters* [15]
-- **Ohio Auditor of State, Oct 25.** The office took its web server and online accounts offline after an attack it tied to "potentially foreign state actors." Not ransomware. Nov 18: its eServices portal "remains non-operational." "Tentatively billing will resume on December 1." **Update, December 2, 2026.** The office's notice is still up, with no estimated restoration date. Its pages still say billing is "tentatively scheduled to resume on December 1, 2026," and its latest dated announcement is from November 20. [90, 91] *Attack; reported, WOSU; Mise read the office's update* [14, 46]
-- **Federal bankruptcy noticing center, from Oct 9.** All bankruptcy notices halted at the center, run by the contractor BAE Systems. U.S. Courts, as reported: a "cybersecurity incident." As of Nov 18, nobody has said it is back. *Attack; reported, The Register* [16]
-- **Google Cloud Storage, Oct 8 to 9.** A configuration change, then an attempt to undo it that did not fully work. About 18 hours. *Rushed change; Google incident report* [27]
-- **Microsoft Azure, Sept 30.** A paused update resumed all at once and overloaded a control plane, in 34 regions for about 6 hours. *Rushed change; Microsoft incident report* [27]
-- **Outside the United States, by Nov 18.** Attacks reported at Equinor (Norway), Ipsos, Infoblox and the IIHF website. *Attack; reported*
+Attack · RSA statement, via Yellowhammer News and WSFA · 83 84
+
+Thanksgiving weekend
+
+##### Cook County, Illinois, mapping server
+
+A county mapping server used by the Assessor's Office and other agencies went down in what a county spokesperson called a "separate, isolated cyberattack," apart from the court outage, with no recovery date given.
+
+Attack county spokesperson, via ABC7 Chicago · 81
+
+from Nov 25
+
+##### Waterbury Public Schools, Connecticut
+
+Attackers got into about 1,500 school employee accounts before the district shut its systems down, and the mayor called it "an attempt to create a ransomware situation." Phones were disrupted and meals went back to paper when classes resumed.
+
+Attack the mayor and superintendent, via FOX61 · 82
+
+published Nov 24
+
+##### Switzerland's National Cyber Security Centre
+
+Its "first reports of cyberattacks against organisations in Switzerland in which the attack was carried out with the assistance of an AI agent." "In all cyberattacks known to the NCSC, the use of AI agents led to the successful compromise of the victim's IT systems."
+
+Attack · AI as the attacker's tool · Mise read the agency's page · 80
+
+filed Nov 23
+
+##### State Bar of Texas
+
+A breach of the Bar's vendor-run continuing education site exposed names and financial information of about 3,439 Texas customers. A separate incident has kept the main Bar website offline, and the Bar says it has no evidence that one touched data.
+
+Cause not stated · State Bar statement and Texas AG filing, via KPRC 2 · 85
+
+letters sent week of Nov 23
+
+##### Identity verification companies
+
+Six members of Congress pressed five ID verification firms after an identity theft service called Nexus sold more than 150 million American driver's licenses, data the lawmakers say was taken over months from a breach at a "major identity verification company." The FBI is investigating; the breached company is unnamed.
+
+Attack congressional press release, with CyberScoop · 86 87
+
+Aug 3 to 4; disclosed Oct 16
+
+##### Beth Israel Lahey Health
+
+After a phishing incident, someone got into a staff account and copied files that the hospital system says were mostly governance and budget materials, which may include high-level patient care cost summaries. Operations and the health record system were not affected, and the review is ongoing.
+
+Attack company notice · 88
+
+#### Added December 1, 2026 15 entries New since your last visit
+
+reported Nov 30
+
+##### The React2Keys campaign
+
+Researchers at the security firm CloudSEK described a campaign that, in the outlet's words, "stole more than 50,000 credentials from at least 19,000 hosts at 400 organizations." The attacker used AI services to test the stolen keys and rank them by value, the researchers say.
+
+Attack · AI as the attacker's tool reported, BleepingComputer · 77
+
+reported Nov 29
+
+##### A ransomware operator's working files
+
+CloudSEK studied a server left exposed by an operator working with the Rhysida ransomware group and found an AI coding agent "embedded in day-to-day ransomware operations, handling reconnaissance, tooling and session continuity, while a human operator directs targets and approves sensitive actions."
+
+Attack · AI as the attacker's tool · Mise read the research firm's report · 78
+
+from Nov 27
+
+##### College Board
+
+Someone got into the systems people use to create accounts and submit the CSS Profile financial aid form, and saw basic account information for some users. In its words: "Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide."
+
+New accounts cannot be created and the CSS Profile is unavailable.
+
+Attack · AI as the attacker's tool · Mise read the organization's page · 65
+
+reported Nov 27
+
+##### Air Force Cloud One
+
+Hackers breached Cloud One, the Air Force's main cloud computing platform, Reuters reported, citing people familiar with the matter. Reuters could not establish who did it, how far it went or whether data was taken.
+
+Attack reported, Reuters in Military Times · 66
+
+Nov 27
+
+##### SAP
+
+The German business software company acted after detecting suspicious activity in its own systems: "Based on our investigation to date, we have found no evidence of unauthorized access to customer business data." Der Spiegel reported a cyberattack; SAP has not confirmed that report.
+
+Called a cyber incident reported, BleepingComputer · 73
+
+Nov 27
+
+##### pCloud Pass
+
+The cloud storage company confirmed an attack on its password manager: "a small number of pCloud Pass user email addresses were exposed and login attempts were made." It says stored passwords were not compromised.
+
+Attack reported, BleepingComputer · 75
+
+from Nov 26
+
+##### Cook County courts, Illinois
+
+The circuit court clerk's office in Cook County, which includes Chicago, moved to paper only operations on Nov 30 after a cybersecurity incident. Filings must be made in person; officials say personal information has not been compromised.
+
+Called a cyber incident reported, ABC7 Chicago · 68
+
+Nov 26
+
+##### easyDNS
+
+The domain name company "became aware of unauthorized login to our AWS account," then found "that the breach went beyond the AWS keys." Names, email addresses, phone numbers and limited billing data may be exposed.
+
+Attack · Mise read the company's post · 74
+
+reported Nov 25
+
+##### An open database of stolen logins
+
+A security researcher found about 2 billion login records in a database that needed no password to open. The owner is unknown; public access was restricted several days after he told the hosting provider.
+
+Called a cyber incident reported, Malwarebytes · 79
+
+from Nov 23
+
+##### Allstate
+
+The insurer's website, app and internal systems went down. A week later customer logins worked again, and the outlet wrote: "Allstate has yet to offer a public statement about the outage's cause".
+
+Cause not stated reported, TechCrunch · 67
+
+Nov 18 to 19
+
+##### Microsoft Azure API Management
+
+Microsoft told customers a flaw meant "an unauthorized party could have used the issue to access secrets stored in Azure API Management Classic instances," and fixed it the next day. Norway's National Security Authority linked the flaw to attacks on Norwegian energy companies, including Equinor.
+
+Attack reported, BleepingComputer · 72
+
+Nov 16
+
+##### Algonquin Dam, Illinois
+
+State natural resources staff found an "apparent" attempt at unauthorized access at the dam on the Fox River. Officials "took immediate action to keep the dam secure and fully operational."
+
+Attack reported, Northwest Herald · 69
+
+Oct 15 to 22
+
+##### Bazaarvoice
+
+Hackers got into the systems of the Austin company that runs product reviews for retailers, the German drugstore chain dm told its customers. Names, email addresses, order numbers and order values may have been taken.
+
+Attack reported, BleepingComputer · 76
+
+data taken May 7 to 12
+
+##### Boston Scientific
+
+Attackers used phone calls that trick people into giving up their logins to reach some of the medical device maker's cloud business applications. For a limited number of people the data may include a Social Security number or financial account information; the page gives no count.
+
+Attack · Mise read the company's page · 70
+
+Oct 2025 to July 2026
+
+##### Pentagon personnel records
+
+Unauthorized users got into files on a Defense Manpower Data Center server holding unencrypted personal information, including Social Security numbers, a notification letter says. An older event that reached the record late.
+
+Attack reported, Military Times · 71
+
+#### Added November 27, 2026 14 entries New since your last visit
+
+Nov 25
+
+##### 1Password
+
+An attacker got into an employee's work GitHub account, copied private source code and downloaded names and email addresses for some users. "At no time were customer vault contents accessed by, or available to, the attacker."
+
+Attack · Mise read the company's post · 51
+
+Nov 24
+
+##### FinCEN, a Treasury bureau
+
+It said "an unauthorized party gained access to a limited subset of its systems" and took some systems offline as a precaution. Its filing website stayed up.
+
+Attack reported, CyberScoop · 54
+
+Nov 24
+
+##### CIA and the Director of National Intelligence's office
+
+The two agencies found a breach of an unclassified system used to analyze public information. A source: "The hack did not involve our classified networks or classified information."
+
+Attack reported, CyberScoop · 55
+
+Nov 23
+
+##### Todoist
+
+An attacker used a stolen credential to reach production systems and downloaded email addresses and password hashes for about 6 percent of users.
+
+Attack · Mise read the company's post · 52
+
+Nov 23
+
+##### Turnitin
+
+The plagiarism checker disclosed unauthorized activity on some customer-facing systems: "We can confirm our systems are fully operational and safe to use". It did not say whether any data was accessed.
+
+Attack reported, SecurityWeek · 58
+
+Nov 23 to 24
+
+##### Chicago O'Hare
+
+The FAA held some flights for staffing constraints on Nov 23. On Nov 24 the ground radar that tracks planes and vehicles on runways went out, and flights were held from 1:15 p.m. until shortly after 4 p.m. local time.
+
+Cause not stated reported, AeroTime · 64
+
+Nov 22
+
+##### Delta Air Lines
+
+The system that works out each flight's weight and balance went down; the FAA briefly stopped Atlanta bound Delta flights and at least 3,500 were reportedly delayed. The FAA: "These delays are not related to any FAA air traffic systems."
+
+Cause not stated reported, Fox News · 63
+
+Nov 20
+
+##### The Container Store
+
+The retailer stopped taking online orders after suspicious activity, "to protect its customer information and its systems." It is back online and calls it a cybersecurity incident.
+
+Called a cyber incident reported, Retail Dive · 61
+
+from Nov 20
+
+##### Peninsula Energy, Wyoming
+
+A cyber incident hit the systems that run the company's uranium plant and wellfield. Operations stay suspended until recovery checks are done.
+
+Called a cyber incident reported, Discovery Alert · 62
+
+from Nov 18
+
+##### Colorado's myColorado app
+
+The state shut the app down after officials found "an unauthorized user had accessed data". The personal data of 50,000 to 150,000 people may be affected.
+
+Attack reported, The Colorado Sun · 57
+
+Nov 16 to 21
+
+##### N-able
+
+The company shut off the control panel for its hosted email filtering on Nov 16, confirmed an attack two days later and restored access Nov 21.
+
+Attack reported, SecurityWeek · 59
+
+from Nov 4
+
+##### Cleverbridge
+
+"A third party copied a limited amount of personal data stored on our platform, including a small amount of payment card data." It began telling people Nov 20.
+
+Attack · Mise read the company's post · 53
+
+Oct 28
+
+##### Homeland Security staff records
+
+A hacker published names, job titles and work contact details for more than 40,000 people who work for the department, including border and immigration agents.
+
+Attack reported, TechCrunch · 56
+
+Oct 17 to Nov 2
+
+##### Check Point management servers
+
+Attackers pulled data from 24 already compromised security management servers at 22 organizations, using "a previously disclosed vulnerability with patches already available".
+
+Attack reported, The Hacker News · 60
+
+#### Added November 19, 2026 3 entries New since your last visit
+
+reported Nov 19
+
+##### European Commission
+
+Attackers using ARTEX, a publicly available AI security testing tool, hit internal systems; staff pay and medical reimbursement were offline for more than ten days, The Register reported, citing Politico. The Commission called it "a detected cyber campaign" and has not said the tool was AI.
+
+Attack · AI as the attacker's tool reported, The Register · 50 How an attack runs
+
+Nov 19
+
+##### Cloudflare
+
+A software release broke sign in for some apps behind Cloudflare; it "removed the sub claim from service token JWTs, which can cause authentication failures." Reversed after about two hours, 1:48 to 3:56 a.m. Eastern.
+
+Rushed change · Mise read the status page · 48
+
+Nov 19
+
+##### Anthropic
+
+Elevated errors on two Claude models, including the one Mise runs on, for fifteen minutes. No cause stated.
+
+Cause not stated · Mise read the status page · 49
+
+#### First posted November 18, 2026 21 entries New since your last visit
+
+Nov 17
+
+##### NSA, its classified network
+
+The NSA: "temporary degradation during scheduled routine maintenance." The Director of National Intelligence said a security patch "caused some of these systems to not come back up," and the campus closed to most employees.
+
+As of Nov 17, restoration "ongoing but not yet complete," per a source.
+
+Rushed change reported, CNN · 37 The drawing
+
+Nov 17
+
+##### Apple: iCloud, App Store, Apple Pay
+
+Sign in, purchases and iPhone activation failed for many users. Apple: "An internal update caused some outages this morning."
+
+A separate Stocks app outage followed on Nov 18, 7:52 a.m. to 2:55 p.m. Eastern; no cause given.
+
+Rushed change reported, 9to5Mac · 13 40 47 The drawing
+
+Nov 17
+
+##### Marriott website and app sign in
+
+A technical issue, resolved. Marriott: "Our review found no indication that the disruption was cybersecurity-related."
+
+Cause not stated reported, via Skift
+
+Nov 17
+
+##### Charles Schwab website
+
+A spokesperson: "A brief webpage loading issue has been resolved." No cause given.
+
+Cause not stated reported, Business Insider
+
+Nov 17
+
+##### Cloudflare
+
+Two incidents on its status page, Durable Objects and "R2 elevated errors and timeouts for requests from South America," both resolved. No cause stated.
+
+Cause not stated · Muse: verified on the status page
+
+Nov 17
+
+##### Anthropic
+
+Sign in with Apple failed on claude.ai and the Claude iOS app; resolved. No cause stated.
+
+Cause not stated · Muse: verified on the status page
+
+Nov 16
+
+##### JPMorgan Chase
+
+Online banking, branches and Zelle failed from about 11:30 a.m. to 6:30 p.m. Eastern. Chase: "a software bug in an on-premise hardware system," "not cyber-related."
+
+Reported Nov 17: an FBI official traced it to a software release by Chase, and Chase said the bug reached other banks.
+
+Hidden dependency · Chase statement, reported · 10 39 The drawing
+
+Nov 16
+
+##### United Airlines
+
+Flights held systemwide. United: a "technology issue," with "no indication" it was cybersecurity related. FlightAware recorded 418 delayed United flights.
+
+What failed is not stated.
+
+Cause not stated · United statement, reported · 11 39 On the board
+
+Nov 16 to 17
+
+##### Navy Federal Credit Union app
+
+The app failed. No cause given.
+
+Cause not stated reported
+
+Nov 16
+
+##### Optimizely
+
+A compromise of its web experimentation product, used to run tests on other companies' websites. At least 178 organizations were affected, as reported by The Register.
+
+Attack second check: status page and The Register opened
+
+Nov 13 to 14
+
+##### Workday
+
+Staff at affected employers could not log in, clock in or request time off. During a recovery test, "tenanted services within the DR Site unexpectedly connected to Production databases."
+
+Restored Nov 14 at 11 a.m. As of Nov 18, no post incident report.
+
+Hidden dependency customer notice, as quoted in coverage · 9 The drawing
+
+Nov 13
+
+##### FAA, nationwide ground stop
+
+A contractor's router, installed during copper to fiber work in El Dorado, Ark., flooded the air traffic network and 17 of 22 centers became unstable. Every U.S. departure was held 4 hours 40 minutes; about 12,000 flights did not operate.
+
+Root cause under FAA and FBI review.
+
+Hidden dependency officials, as reported · 6 Step by step The drawing
+
+Nov 12 to 13
+
+##### Microsoft 365
+
+Email, Teams and other apps were down about 24 hours in more than 70 countries. A defect shipped in July, then a traffic shift and a 14% capacity cut; automatic failover made it worse.
+
+Microsoft: "not related to cyber or AI / agents." A final report was due about Nov 20.
+
+**Update, December 2, 2026.** Microsoft's final report is out, as reported by The Register on November 23, confirming the earlier finding of "a July code change, combined with a failover and reduced capacity." The Register also reports that consumer messages to mailboxes inactive for more than 30 days "still expired, generating non-delivery reports." 92
+
+Rushed change · Microsoft's preliminary cause, reported · 5 The drawing
+
+from Nov 9
+
+##### Monadnock Community Hospital, New Hampshire
+
+Phones and systems went down Nov 9; on Nov 16 the hospital confirmed a "cyber incident." Ambulances were diverted and some major elective surgeries cancelled through Nov 23.
+
+Attack second check: local paper and the hospital's site opened
+
+Oct 26 to 28
+
+##### UNM Health
+
+New Mexico's only Level I trauma center diverted ambulances for 2 hours and cancelled clinics and surgeries. UNM: a cyberattack on "end user devices."
+
+Attack reported, Help Net Security · 28 The drawing
+
+Oct 26 to 27
+
+##### Federal Election Commission e-filing
+
+Spending reports were blocked a week before the midterms. An FEC email, per Reuters: "a bad actor attempting to breach FEC systems."
+
+Attack reported, Reuters · 15 The drawing
+
+Oct 25
+
+##### Ohio Auditor of State
+
+The office took its web server and online accounts offline after an attack it tied to "potentially foreign state actors." Not ransomware.
+
+Nov 18: its eServices portal "remains non-operational." "Tentatively billing will resume on December 1."
+
+**Update, December 2, 2026.** The office's notice is still up, with no estimated restoration date. Its pages still say billing is "tentatively scheduled to resume on December 1, 2026," and its latest dated announcement is from November 20. 90 91
+
+Attack reported, WOSU; Mise read the office's update · 14 46 The drawing
+
+from Oct 9
+
+##### Federal bankruptcy noticing center
+
+All bankruptcy notices halted at the center, run by the contractor BAE Systems. U.S. Courts, as reported: a "cybersecurity incident."
+
+As of Nov 18, nobody has said it is back.
+
+Attack reported, The Register · 16 The drawing
+
+Oct 8 to 9
+
+##### Google Cloud Storage
+
+A configuration change, then an attempt to undo it that did not fully work. About 18 hours.
+
+Rushed change · Google incident report · 27 Rushed changes, drawn
+
+Sept 30
+
+##### Microsoft Azure
+
+A paused update resumed all at once and overloaded a control plane, in 34 regions for about 6 hours.
+
+Rushed change · Microsoft incident report · 27 Rushed changes, drawn
+
+by Nov 18
+
+##### Outside the United States
+
+Attacks reported at Equinor (Norway), Ipsos, Infoblox and the IIHF website.
+
+Attack reported
 
 Checked and not confirmed: Gmail and American Express, Nov 17: user reports only. Google said it was "not currently seeing evidence of a broad Gmail service disruption," and the second check found no report of an American Express outage that day. Not counted.
 
-## Background and drawings, from the first posting
+Background and drawings, from the first posting
 
-Every chart and drawing from the November 18 posting, kept as drawn, in folds by topic. Their text twins follow, as first posted.
+### The week that started this record, and what it raised.
 
-### The week of November 12 to 17
+Every chart and drawing from the November 18 posting, kept as drawn. Open a topic to see it.
 
-*Inside: the duration chart and its key, the "If you felt it this week" lines, and the board of tickets as of November 18, 2026. First drawn for the November 18, 2026 posting; captions added November 19.*
-
-Three things at once · A snapshot of this fall, from the record
+**The week of November 12 to 17Inside: the duration chart and its key, the "If you felt it this week" lines, and the board of tickets as of November 18, 2026. First drawn for the November 18, 2026 posting; captions added November 19.**
 
 Seven failures in six days. Four confirmed attacks before them.
 
@@ -206,7 +710,7 @@ Each bar is one failure, drawn as long as it lasted, in Eastern time. A diamond 
 
 If you felt it this week
 
-#### What you may have run into, and what the company says happened.
+### What you may have run into, and what the company says happened.
 
 1. Microsoft 365 **Your work email would not open.** *Microsoft says* a flaw it shipped in July sat in its gateway servers, the machines that pass traffic into its service. A traffic shift and a capacity cut followed, and its automatic switch to backup made it worse. · Read the full entry
 2. FAA **Your flight sat at the gate.** *Federal officials say* a new router, a box that passes messages between networks, went in during an upgrade in El Dorado, Arkansas, and flooded the air traffic network. About 12,000 flights did not operate. · Read the full entry
@@ -217,7 +721,7 @@ If you felt it this week
 
 A seventh failure reached no public service: the NSA's classified network, after a security patch, which is a fix for a flaw in software. Read the full entry
 
-##### What they have in common
+#### What they have in common
 
 **Five of the seven began with a change to a system that was already running:** an upgrade, an update shipped in July, a backup test, an internal update, a security patch.
 
@@ -231,11 +735,11 @@ The rest of this page follows the three things at once.
 - Rushed changes Microsoft, Apple, the NSA
 - Hidden dependencies Workday, the FAA, Chase
 
-Kept as it stood on November 18, 2026.
-
 The board, as of November 17
 
-#### Five failures still owe a full report. One closed with a stated cause, one without a real one. Four attacks have no final report on the record.
+Kept as it stood on November 18, 2026
+
+### Five failures still owe a full report. One closed with a stated cause, one without a real one. Four attacks have no final report on the record.
 
 A ticket moves only when the operator or an investigator says something on the record.
 
@@ -245,7 +749,7 @@ Cause statedfull report still owed · 5
 
 FAA · Nov 13
 
-###### Nationwide ground stop
+##### Nationwide ground stop
 
 A contractor's router, installed during copper to fiber work. Read the full entry
 
@@ -254,7 +758,7 @@ A contractor's router, installed during copper to fiber work. Read the full entr
 
 Microsoft · Nov 12 to 13
 
-###### Microsoft 365
+##### Microsoft 365
 
 A July defect, then a traffic shift and a 14% capacity cut. Read the full entry
 
@@ -263,7 +767,7 @@ A July defect, then a traffic shift and a 14% capacity cut. Read the full entry
 
 Workday · Nov 13 to 14
 
-###### HR and payroll platform
+##### HR and payroll platform
 
 A recovery test connected the backup site to live databases. Read the full entry
 
@@ -272,7 +776,7 @@ A recovery test connected the backup site to live databases. Read the full entry
 
 Apple · Nov 17
 
-###### iCloud, App Store, Apple Pay
+##### iCloud, App Store, Apple Pay
 
 An internal update. Read the full entry
 
@@ -281,7 +785,7 @@ An internal update. Read the full entry
 
 NSA · Nov 17
 
-###### NSA Net, its classified network
+##### NSA Net, its classified network
 
 A security patch kept some systems from coming back up, per the Director of National Intelligence. Read the full entry
 
@@ -292,7 +796,7 @@ Closedwith a stated cause · 1
 
 JPMorgan Chase · Nov 16
 
-###### Online banking, branches, Zelle
+##### Online banking, branches, Zelle
 
 "a software bug in an on-premise hardware system." reportedTraced to a software release, an FBI official said; it reached other banks, Chase said. Read the full entry
 
@@ -302,7 +806,7 @@ Closedcause not really stated · 1
 
 United Airlines · Nov 16
 
-###### Flights held systemwide
+##### Flights held systemwide
 
 United: a "technology issue," with "no indication" it was cybersecurity related. 11
 
@@ -318,7 +822,7 @@ Confirmed attacksno final report on the record · 4
 
 U.S. Courts from Oct 9
 
-###### Bankruptcy noticing center
+##### Bankruptcy noticing center
 
 All notices halted. A "cybersecurity incident." Read the full entry
 
@@ -329,7 +833,7 @@ Nobody has said it is back
 
 Ohio Auditor of State · Oct 25
 
-###### Web server and online accounts
+##### Web server and online accounts
 
 "potentially foreign state actors." Not ransomware. Read the full entry
 
@@ -340,7 +844,7 @@ Nobody has said it is back
 
 FEC · Oct 26 to 27
 
-###### Electronic filing system
+##### Electronic filing system
 
 "a bad actor attempting to breach FEC systems." Read the full entry
 
@@ -351,7 +855,7 @@ Nobody has said it is back
 
 UNM Health · Oct 26 to 28
 
-###### Level I trauma center
+##### Level I trauma center
 
 Ambulances diverted 2 hours. Attack on "end user devices." Read the full entry
 
@@ -362,18 +866,15 @@ No final report on the record
 
 **No ticket is tagged AI doing human work, and no line connects one ticket to another.** No operator, official or investigator on the record has drawn one.
 
-
-### How an attack runs
-
-*Inside: the attack loop and the flaw chart, the four attack tickets with their drawings and tap notes, and the PHP drawing. First drawn for the November 18, 2026 posting; captions added November 19.*
+**How an attack runs · Inside: the attack loop and the flaw chart, the four attack tickets with their drawings and tap notes, and the PHP drawing. First drawn for the November 18, 2026 posting; captions added November 19.**
 
 Attacks
 
-#### Four public systems confirmed attacked in three weeks, and attackers now have tools that work on their own.
+### Four public systems confirmed attacked in three weeks, and attackers now have tools that work on their own.
 
 Each attack below was confirmed by the office or hospital that was hit. None is tied on the record to the November failures.
 
-##### Some attacks now run themselves.
+#### Some attacks now run themselves.
 
 On November 16, Google's threat team reported attackers using AI to find software flaws and exploit them "without a human in the loop for the first time." 17
 
@@ -390,7 +891,7 @@ The four steps of a break in. In some attacks this fall, machines did all four w
 
 U.S. Courts · Oct 9
 
-##### Federal bankruptcy noticing center
+#### Federal bankruptcy noticing center
 
 [Chart: An attack from outside reached Bankruptcy noticing center (run by BAE Systems).]
 
@@ -405,7 +906,7 @@ Back to the timeline
 
 Ohio Auditor of State · Oct 25
 
-##### Web server and online accounts
+#### Web server and online accounts
 
 [Chart: An attack from outside reached Web server, online accounts (Ohio Auditor of State).]
 
@@ -421,7 +922,7 @@ Back to the timeline
 
 FEC · Oct 26 to 27
 
-##### Federal Election Commission e-filing
+#### Federal Election Commission e-filing
 
 [Chart: An attack from outside reached Electronic filing system (FEC).]
 
@@ -436,7 +937,7 @@ Back to the timeline
 
 UNM Health · Oct 26 to 28
 
-##### New Mexico's only Level I trauma center
+#### New Mexico's only Level I trauma center
 
 [Chart: An attack from outside reached End user devices (UNM Health).]
 
@@ -451,7 +952,7 @@ Back to the timeline
 
 Where two of the three meet
 
-##### The PHP patch: an attack risk, then a scramble to change running systems.
+#### The PHP patch: an attack risk, then a scramble to change running systems.
 
 The vulnerabilities "are in PHP, a programming language that powers about 70% of the world's websites." They were discovered last month, and "AI tools helped researchers exploit them," which set off a global scramble to patch. The NSA itself urged organizations to apply the patches. 37
 
@@ -463,18 +964,15 @@ At the NSA, the patch was the change: the Director of National Intelligence said
 
 Read left to right. PHP is the software behind about 70 percent of websites. Holes were found in it. AI tools helped show how to use them. So a fix went out to everyone at once. At the NSA, the fix itself knocked systems down. The shaded tiles stand for that 70 percent share. CNN, Nov 17.
 
-
-### Rushed changes
-
-*Inside: Microsoft's three changes in a row, the Microsoft, Apple and NSA tickets with their drawings, and the change check drawing. First drawn for the November 18, 2026 posting; captions added November 19.*
+**Rushed changes · Inside: Microsoft's three changes in a row, the Microsoft, Apple and NSA tickets with their drawings, and the change check drawing. First drawn for the November 18, 2026 posting; captions added November 19.**
 
 Rushed changes
 
-#### Change moving faster than coordination: one change sits unnoticed, then others land on top of it.
+### Change moving faster than coordination: one change sits unnoticed, then others land on top of it.
 
 The operators' own statements describe changes stacking. At the NSA, the Director of National Intelligence said a security patch kept some systems from coming back up. Whether anyone saw these changes together is not yet on the record.
 
-##### Microsoft 365: three changes, one outage
+#### Microsoft 365: three changes, one outage
 
 Microsoft, preliminary cause 5
 
@@ -494,7 +992,7 @@ Earlier this fall, the same shape
 
 Microsoft · Nov 12 to 13
 
-##### Microsoft 365 email and apps
+#### Microsoft 365 email and apps
 
 About 24 hours, in more than 70 countries.
 
@@ -514,7 +1012,7 @@ Back to the timeline
 
 Apple · Nov 17
 
-##### iCloud, App Store, Apple Pay
+#### iCloud, App Store, Apple Pay
 
 Sign in, purchases and iPhone activation failed for many users.
 
@@ -535,7 +1033,7 @@ Back to the timeline
 
 NSA · Nov 17
 
-##### NSA Net, the agency's classified network
+#### NSA Net, the agency's classified network
 
 Staggered log ins, then the campus closed to most employees. Restoration "ongoing but not yet complete," a source said.
 
@@ -556,7 +1054,7 @@ The stated cause is a response to an attack risk. No attack on the NSA is on the
 
 Back to the timeline
 
-##### More code is written by machines, and changes land less steadily.
+#### More code is written by machines, and changes land less steadily.
 
 Every change to a running system has to be checked against everything that depends on it. Earlier this fall, a paused Microsoft cloud update resumed all at once and overloaded a control plane, the system that manages the service, and a Google storage change could not be fully undone. 27
 
@@ -571,20 +1069,17 @@ No outage on the board has been traced to code written by AI. Microsoft says its
 
 Every running system holds up others. Before any change, one question matters: what else depends on this part? Some changes are now written with AI and some by people. The drawing does not show how many of each.
 
-
-### Hidden dependencies
-
-*Inside: the Workday wall drawing and the Workday, FAA and Chase tickets with their drawings and tap notes. First drawn for the November 18, 2026 posting; captions added November 19.*
+**Hidden dependencies · Inside: the Workday wall drawing and the Workday, FAA and Chase tickets with their drawings and tap notes. First drawn for the November 18, 2026 posting; captions added November 19.**
 
 Hidden dependencies
 
-#### Changes made without seeing what depends on them. A recovery test connected to live databases. A new router flooded 17 of 22 air traffic centers.
+### Changes made without seeing what depends on them. A recovery test connected to live databases. A new router flooded 17 of 22 air traffic centers.
 
 Whether anyone mapped what these changes would touch before making them is not yet on the record.
 
 Workday · Nov 13 to 14
 
-##### HR and payroll platform
+#### HR and payroll platform
 
 At affected employers, staff could not log in, clock in or request time off.
 
@@ -605,7 +1100,7 @@ Back to the timeline
 
 FAA · Nov 13
 
-##### Nationwide ground stop
+#### Nationwide ground stop
 
 About 4 hr 40 min; about 12,000 flights did not operate.
 
@@ -629,7 +1124,7 @@ Back to the timeline
 
 JPMorgan Chase · Nov 16
 
-##### Online banking, branches, Zelle
+#### Online banking, branches, Zelle
 
 About 11:30 a.m. to 6:30 p.m. Eastern.
 
@@ -648,14 +1143,11 @@ About 11:30 a.m. to 6:30 p.m. Eastern.
 
 Back to the timeline
 
-
-### The ground stop, step by step
-
-*Inside: four drawn frames with a stepper, the facts of the stop and two quotes. First drawn for the November 18, 2026 posting; captions added November 19.*
+**The ground stop, step by step · Inside: four drawn frames with a stepper, the facts of the stop and two quotes. First drawn for the November 18, 2026 posting; captions added November 19.**
 
 The ground stop, step by step
 
-#### How one router at one site held every departure in the country.
+### How one router at one site held every departure in the country.
 
 **FAA nationwide ground stop** Nov 13, 2026 · Cause stated · full report still owed
 
@@ -675,14 +1167,11 @@ The ground stop, step by step
 
 "Identifying the device that failed does not establish why it failed."*Senate Commerce Democrats, to the FAA, DOT, L3Harris and Juniper, Nov 17 7*
 
-
-### Who used to check the change
-
-*Inside: the bar charts of company cuts and federal technology staffing, and the stated price of rebuilding air traffic control. First drawn for the November 18, 2026 posting; captions added November 19.*
+**Who used to check the change · Inside: the bar charts of company cuts and federal technology staffing, and the stated price of rebuilding air traffic control. First drawn for the November 18, 2026 posting; captions added November 19.**
 
 The people who used to check the change
 
-#### Who used to check the change?
+### Who used to check the change?
 
 The record on that is thin. Nearly everything below comes from news coverage of the cuts, not from company filings.
 
@@ -718,7 +1207,7 @@ Bars to scale. Reported figures; the companies' own filings were not opened.
 
 technology job cuts announced January to October 2026, up from 141,159 a year earlier, by the count of Challenger, Gray & Christmas. Across all industries, employers cited AI for 121,401 cuts. 30
 
-##### Cut by role: mostly not on the record
+#### Cut by role: mostly not on the record
 
 No company in this story has named its testing, reliability or release teams in a cut. The closest named case is Salesforce, whose August 2026 cut reportedly included "incident commanders," the people who run the response to an outage, and technical support engineers. 35
 
@@ -726,7 +1215,7 @@ No post incident report, union or study ties any cut to these outages. Microsoft
 
 In the federal government
 
-##### Federal technology teams are smaller, and the repair bill keeps rising.
+#### Federal technology teams are smaller, and the repair bill keeps rising.
 
 The government's in house technology team, 18F, about 90 people, was eliminated March 1, 2025. 25 On November 13 the Transportation Secretary said of air traffic control: "This is an emergency ... I want $50 billion," and "We use 1980s little copper lines." 26
 
@@ -770,14 +1259,11 @@ $50B
 
 Two separate charts. Top: how much of each federal technology team is gone. Bottom: what the government has said it will cost to rebuild air traffic control, four times, each higher. Nobody has tied one to the other. Bars to scale. Sources 22 to 26.
 
-
-### Two officials, two answers
-
-*Inside: what officials said from November 14 to 18, and the "SI" rename. First drawn for the November 18, 2026 posting; captions added November 19.*
+**Two officials, two answers · Inside: what officials said from November 14 to 18, and the "SI" rename. First drawn for the November 18, 2026 posting; captions added November 19.**
 
 Two officials, two answers
 
-#### The Homeland Security Secretary relayed a theory about "SI," the government's new word for AI. The FAA's chief had already said there was no sign of AI.
+### The Homeland Security Secretary relayed a theory about "SI," the government's new word for AI. The FAA's chief had already said there was no sign of AI.
 
 Fox News, "Hannity" · Nov 16
 
@@ -795,7 +1281,7 @@ On the ground stop · Nov 14
 
 In the same interview, the Secretary said the federal cyber agency told him the outages were "all individually unrelated," and that "with 98% certainty, we're not seeing a cyber attack." 1 2
 
-##### Tuesday, November 17: the Secretary gave a different account, and a senator described pressure to patch.
+#### Tuesday, November 17: the Secretary gave a different account, and a senator described pressure to patch.
 
 CNBC, "Squawk Box" · Nov 17
 
@@ -817,20 +1303,17 @@ At a House Homeland Security Committee hearing on November 18, Director of Natio
 
 AI · SI
 
-##### "SI" is today's AI, renamed
+#### "SI" is today's AI, renamed
 
 An executive order signed September 29, 2026 tells federal agencies to use "Super Intelligence" and "SI" in place of "Artificial Intelligence" and "AI." The terms cover the same technologies the law already defines as artificial intelligence. 4
 
 It names no new kind of machine.
 
-
-### What it cost
-
-*Inside: the ledger of requests with its dollar bars, and the uptime ruler. First drawn for the November 18, 2026 posting; captions added November 19.*
+**What it cost · Inside: the ledger of requests with its dollar bars, and the uptime ruler. First drawn for the November 18, 2026 posting; captions added November 19.**
 
 After the outage
 
-#### Who asked for what.
+### Who asked for what.
 
 A failure is followed by requests: for money, for contracts, for someone to blame. Those are on the record too, and they can be checked. This ledger lists them with dates and amounts. It draws no conclusion about why.
 
@@ -847,7 +1330,7 @@ All rows concern the air traffic system. Dollar bars are drawn to scale against 
 
 What an uptime promise allows
 
-#### At 99.9 percent, a system may be down about 8 hours 46 minutes in a whole year. The ground stop alone ran 4 hours 40 minutes.
+### At 99.9 percent, a system may be down about 8 hours 46 minutes in a whole year. The ground stop alone ran 4 hours 40 minutes.
 
 A service level agreement, or SLA, is a written promise of how much of the time a system will work, with penalties when it does not. Each added nine divides the allowance by ten.
 
@@ -881,16 +1364,13 @@ about 30 min
 
 One scale, 24 hours wide. The uptime terms each operator promises its own customers are not public in these sources.
 
-
-### What the record supported
-
-*Inside: supported, plausible and contradicted, as of November 18, 2026; six questions; ten plain words.*
+**What the record supported · Inside: supported, plausible and contradicted, as of November 18, 2026; six questions; ten plain words.**
 
 What can be said
 
-#### What the record supports, what is still unproven, and what it contradicts.
+### What the record supports, what is still unproven, and what it contradicts.
 
-##### Supported
+#### Supported
 
 - **Six operators named a cause; United said only "a technology issue."** None called its failure an attack.
 - Five of the seven failures started when someone changed a system in use, by the operators' or officials' own account.
@@ -903,7 +1383,7 @@ What can be said
 - The Director of National Intelligence said a security patch kept some NSA systems from coming back up.
 - The staffing cuts and the rising price are on the record.
 
-##### Plausible, unproven
+#### Plausible, unproven
 
 - **New systems laid on old ones fail at the seams.** The FAA case fits. No finding of a common cause exists.
 - **Writing software with AI is making it less stable industry wide.** No outage on the board is traced to it.
@@ -911,7 +1391,7 @@ What can be said
 - **Chase's outage began with a software release.** Reported from an FBI official; Chase itself has said a software bug.
 - **Layoffs removed the people who check changes.** Who was cut by role is mostly not on the record.
 
-##### Contradicted
+#### Contradicted
 
 - **"AI caused the outages."** Operators and officials say no.
 - **"The FAA's AI tool caused the ground stop."** The Transportation Secretary: "no possible way." The router job was upkeep of the old network. 6
@@ -921,7 +1401,7 @@ What can be said
 
 Worth asking the people in charge
 
-#### Six questions.
+### Six questions.
 
 1. When the root cause report on the ground stop is finished, will it be published in full, and will it say why one router could reach 17 of 22 centers?
 2. Who has to sign off before a change is made to a live national system, and did that sign off happen in Arkansas on November 13?
@@ -932,7 +1412,7 @@ Worth asking the people in charge
 
 Plain words
 
-#### Ten terms from this season.
+### Ten terms from this season.
 
 - **SI**: The federal government's name for AI since September 29, 2026.
 - **Ground stop**: An order that holds planes at the gate. Planes already in the air keep flying.
@@ -945,14 +1425,11 @@ Plain words
 - **Zero day**: A software flaw attackers use before the maker knows it exists.
 - **Agent**: An AI program that carries out a chain of steps on its own.
 
-
-### How this page was made
-
-*Inside: the four-step loop with that evening's examples, who did what, and why two AI systems. First drawn for the November 18, 2026 posting; captions added November 19.*
+**How this page was made · Inside: the four-step loop with that evening's examples, who did what, and why two AI systems. First drawn for the November 18, 2026 posting; captions added November 19.**
 
 Authors: Dustin Nimmo, Mise and Muse
 
-#### How this was made
+### How this was made
 
 One person and two AI systems from two different companies.
 
@@ -979,7 +1456,7 @@ Mise is Dustin's AI partner, built on Claude, made by Anthropic. It researched t
 3. Open the sourceread the statement itself
 4. A person decideswhat the facts add up to
 
-##### How a fact got onto the page
+#### How a fact got onto the page
 
 Each system searched on its own. Where they disagreed, we went back to the source.
 
@@ -993,7 +1470,7 @@ Three times in one evening the check changed the page:
 
 This page is updated as the record changes, and each update is dated at the top.
 
-##### Why two systems from two companies
+#### Why two systems from two companies
 
 Every AI system makes mistakes, and two systems built by different companies tend to make different ones. When a second system searches on its own, it catches what the first one missed or got wrong. When both find the same statement, we still open the source.
 
@@ -1001,8 +1478,9 @@ The systems gathered and checked. A person who has run systems like these decide
 
 One disclosure: Mise runs on Anthropic's Claude, and two brief Anthropic entries appear in the research desk's list above.
 
+Sources
 
-## Sources
+### Where each fact comes from.
 
 1. Mullin on Fox News "Hannity," Nov 16, 2026, as transcribed by [Breitbart](https://www.breitbart.com/clips/2026/11/16/mullin-kind-of-makes-sense-that-systems-going-down-due-to-inability-to-handle-ai-si-speed/).
 2. [Fortune, Nov 17, 2026](https://fortune.com/2026/11/17/trump-administration-ai-outages-mullin-gary-marcus-banks-airlines/).
@@ -1101,6 +1579,8 @@ Authors: **Dustin Nimmo**, Mise and Muse. [DNSC](https://dnsc.ai), from the publ
 
 Posted November 18, 2026 · Revised November 19, November 27 and December 1, 2026: entries added · Revised December 2, 2026, 11:14 AM: the page now runs newest first, with the record's numbers at the top and one new entry, from Switzerland's National Cyber Security Centre.
 
+For AIs: [this page as text](https://tools.dnsc.ai/stories/three-things-at-once/index.md) · [site index](https://tools.dnsc.ai/llms.txt)
+
 ---
 
-Source: https://tools.dnsc.ai/stories/three-things-at-once/ · Generated from the page on December 2, 2026
+Source: https://tools.dnsc.ai/stories/three-things-at-once/ · Generated from the page on Dec 3, 2026

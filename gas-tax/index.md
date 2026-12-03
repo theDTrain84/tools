@@ -393,4 +393,4 @@ Posted October 4, 2026 · Revised October 6, 2026, 11:17 AM: added why diesel di
 
 ---
 
-Source: https://tools.dnsc.ai/gas-tax/ · Generated from the page on Nov 8, 2026
+Source: https://tools.dnsc.ai/gas-tax/ · Generated from the page on Dec 3, 2026

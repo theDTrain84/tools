@@ -34,4 +34,4 @@ Type a five letter word and press Enter. Blue means the right letter in the righ
 
 ---
 
-Source: https://tools.dnsc.ai/well/one-word/ · Generated from the page on Nov 8, 2026
+Source: https://tools.dnsc.ai/well/one-word/ · Generated from the page on Dec 3, 2026
