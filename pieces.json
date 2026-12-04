@@ -5,7 +5,7 @@
   {
    "slug": "inside-the-bill",
    "href": "civic/inside-the-bill/",
-   "title": "The Bipartisan American Affordability and Jobs Act of 2026, headed to the President, has ten parts.",
+   "title": "The Bipartisan American Affordability and Jobs Act of 2026, signed into law on December 3, has ten parts.",
    "line": "H.R. 2347 is a permitting and energy bill of about 70,500 words. The House passed all of it at once, 249 to 176, on December 1, 2026. Tap a part to see what it does.",
    "type": "piece",
    "section": "stories",
@@ -17,13 +17,14 @@
    "preview": "assets/previews/inside-the-bill.jpg",
    "related": [
     "who-pays-for-the-data-center"
-   ]
+   ],
+   "updated": "2026-12-04"
   },
   {
    "slug": "who-pays-for-the-data-center",
    "href": "civic/who-pays-for-the-data-center/",
-   "title": "A bill headed to the President says data centers must pay the full cost of the power plants and lines built to serve them. The House passed it 249 to 176 on December 1.",
-   "line": "Under H.R. 2347, no part of that cost may be charged to any other customer, homes included. The Senate passed it 62 to 33 on November 19; as of December 2 it is not signed.",
+   "title": "A law signed on December 3, 2026 says data centers must pay the full cost of the power plants and lines built to serve them. The House passed it 249 to 176 on December 1.",
+   "line": "Under H.R. 2347, no part of that cost may be charged to any other customer, homes included. The Senate passed it 62 to 33 on November 19; the President signed it on December 3.",
    "type": "piece",
    "section": "stories",
    "topic": "Data centers",
@@ -35,7 +36,8 @@
    "related": [
     "inside-the-bill",
     "data-centers-on-the-ballot"
-   ]
+   ],
+   "updated": "2026-12-04"
   },
   {
    "slug": "ohio-minimum-wage-2027",

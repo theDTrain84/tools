@@ -1,6 +1,6 @@
 # Inside the bill
 
-> The Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347), a permitting and energy bill headed to the President, has ten parts and about 70,500 words. Each part drawn to scale by its words, with what it does and what it means here, from the bill's text; how Congress voted on all ten at once, and how Ohio's members voted. The House passed it 249 to 176 on December 1, 2026. Not law until signed.
+> The Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347), a permitting and energy law signed on December 3, 2026, has ten parts and about 70,500 words. Each part drawn to scale by its words, with what it does and what it means here, from the bill's text; how Congress voted on all ten at once, and how Ohio's members voted. The House passed it 249 to 176 on December 1, 2026. Signed into law December 3, 2026.
 
 DNSC · From the public record
 
@@ -8,11 +8,11 @@ Inside the bill · December 2, 2026 · Understanding the week, from the record
 
 Congress · H.R. 2347 · December 1, 2026
 
-## The Bipartisan American Affordability and Jobs Act of 2026, headed to the President, has ten parts.
+## The Bipartisan American Affordability and Jobs Act of 2026, signed into law on December 3, has ten parts.
 
 H.R. 2347 is a permitting and energy bill of about 70,500 words. The House passed all of it at once, 249 to 176, on December 1, 2026. [1][2]
 
-Posted December 2, 2026 · Not law until signed
+Posted December 2, 2026 · Revised December 4, 2026, 7:18 AM: the President signed the bill on December 3 · Signed into law December 3, 2026
 
 ### The bill, part by part
 
@@ -83,19 +83,19 @@ Districts from the House Clerk’s member list. [5]
 
 Where it stands
 
-### Where the bill stands
+### Where the law stands
 
 1. **Senate** 62 to 33 · Nov. 19, 2026 [3]
 2. **House** 249 to 176 · Dec. 1, 2026 [2]
-3. *Now* **President** Not signed as of Dec. 2, 2026 [4]
-4. **Law** Not yet
+3. **President** Signed · Dec. 3, 2026 [4]
+4. *Now* **Law** Enacted
 
 Sources
 
 1. U.S. Government Publishing Office, H.R. 2347, Engrossed Amendment as passed by the Senate, November 19, 2026, the “Bipartisan American Affordability and Jobs Act of 2026”, read December 2, 2026: Divisions A, B and C, the sections named on each card, [govinfo.gov](https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm). Word counts are of this text, table of contents left out.
 2. Office of the Clerk, U.S. House of Representatives, roll call 332, December 1, 2026, “On Motion to Concur in the Senate Amendment,” 249 yeas, 176 nays, 8 not voting, [clerk.house.gov](https://clerk.house.gov/evs/2026/roll332.xml). The Clerk lists the vote under the bill’s original House title, the Survivor Justice Tax Prevention Act; the Senate replaced the bill’s whole text, keeping that act as Division C.
 3. U.S. Senate, roll call vote 270, November 19, 2026, “On Passage of the Bill H.R. 2347, as Amended,” 62 to 33, [senate.gov](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.xml).
-4. U.S. Government Publishing Office, bill status for H.R. 2347, updated December 2, 2026; the last action listed is the House vote of December 1, [govinfo.gov](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml).
+4. The White House, “Congressional Bill H.R. 2347 Signed into Law,” December 3, 2026, [whitehouse.gov](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/).
 5. Office of the Clerk, U.S. House of Representatives, member data, published November 30, 2026, districts for Ohio’s members, [clerk.house.gov](https://clerk.house.gov/xml/lists/MemberData.xml).
 
 Built by **Dustin Nimmo**, founder of [DNSC](https://dnsc.ai) in West Chester, Ohio.
@@ -104,4 +104,4 @@ Last verified Dec. 2, 2026, against the bill text and both roll calls. If a fact
 
 ---
 
-Source: https://tools.dnsc.ai/civic/inside-the-bill/ · Generated from the page on Dec 3, 2026
+Source: https://tools.dnsc.ai/civic/inside-the-bill/ · Generated from the page on Dec 4, 2026

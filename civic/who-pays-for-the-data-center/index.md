@@ -1,6 +1,6 @@
 # Who pays for the data center
 
-> A bill headed to the President, H.R. 2347, says data centers must pay the full cost of the power plants and lines built to serve them, and that no part of that cost may go on any other customer's electric bill. The House passed it 249 to 176 on December 1, 2026. What the section says, who would apply it, and what it leaves to states and towns. Not law until signed.
+> A law signed on December 3, 2026, H.R. 2347, says data centers must pay the full cost of the power plants and lines built to serve them, and that no part of that cost may go on any other customer's electric bill. The House passed it 249 to 176 on December 1, 2026. What the section says, who would apply it, and what it leaves to states and towns. Signed into law December 3, 2026.
 
 DNSC · From the public record
 
@@ -8,13 +8,13 @@ Who pays for the data center · December 2, 2026 · Understanding the week, from
 
 Congress · Electric bills · December 1, 2026
 
-## A bill headed to the President says data centers must pay the full cost of the power plants and lines built to serve them.
+## A law signed on December 3, 2026 says data centers must pay the full cost of the power plants and lines built to serve them.
 
 The rule is one section, 3.5 percent of the text, of a much larger permitting and energy bill. The House passed the whole bill 249 to 176 on December 1. [1][2]
 
 The bill is the Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347). [1]
 
-Posted December 2, 2026 · Not law until signed
+Posted December 2, 2026 · Revised December 4, 2026, 7:18 AM: the President signed the bill on December 3 · Signed into law December 3, 2026
 
 [Chart: Drawing of the rule in section 229. Power plants, power lines and substations built to serve one data center flow by a solid arrow to the data center's bill, which carries all of that cost. A dashed line to your home's bill stops short; on the home bill the line for the data center build-out reads $0, none of the cost.]
 
@@ -46,12 +46,12 @@ Also in the same bill
 
 Where it stands
 
-### Where the bill stands
+### Where the law stands
 
 1. **Senate** 62 to 33 · Nov. 19, 2026 [3]
 2. **House** 249 to 176 · Dec. 1, 2026 [2]
-3. *Now* **President** Not signed as of Dec. 2, 2026 [4]
-4. **Law** Not yet
+3. **President** Signed · Dec. 3, 2026 [4]
+4. *Now* **Law** Enacted
 
 How Congress voted
 
@@ -83,7 +83,7 @@ What it does not settle
 
 - *Siting* Left to states, towns and Tribes. The Energy Department “shall not make any recommendation.” Sec. 2117 [1]
 - *Old deals* Stand unless the state revises them. Sec. 229(f) [1]
-- *Law* Not signed as of December 2, 2026. [4]
+- *Law* Signed into law December 3, 2026. [4]
 
 **The bill’s words, and plain ones**
 
@@ -100,7 +100,7 @@ Sources
 1. U.S. Government Publishing Office, H.R. 2347, Engrossed Amendment as passed by the Senate, November 19, 2026, the “Bipartisan American Affordability and Jobs Act of 2026”: Sec. 2107, Ratepayer protection, which adds section 229 to the Federal Power Act, and Sec. 2117, Data Center Community Assistance Program, [govinfo.gov](https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm).
 2. Office of the Clerk, U.S. House of Representatives, roll call 332, December 1, 2026, “On Motion to Concur in the Senate Amendment,” 249 yeas, 176 nays, 8 not voting, [clerk.house.gov](https://clerk.house.gov/evs/2026/roll332.xml). The Clerk lists the vote under the bill’s original House title, the Survivor Justice Tax Prevention Act; the Senate replaced the bill’s whole text with the energy bill.
 3. U.S. Senate, roll call vote 270, November 19, 2026, “On Passage of the Bill H.R. 2347, as Amended,” 62 to 33, [senate.gov](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.xml).
-4. U.S. Government Publishing Office, bill status for H.R. 2347, updated December 2, 2026; the last action listed is the House vote of December 1, [govinfo.gov](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml).
+4. The White House, “Congressional Bill H.R. 2347 Signed into Law,” December 3, 2026, [whitehouse.gov](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/).
 5. 16 U.S.C. 824(b)(1), Federal Power Act, as published by the Legal Information Institute, [law.cornell.edu](https://www.law.cornell.edu/uscode/text/16/824).
 6. Public Utilities Commission of Ohio, “About Us,” [puco.ohio.gov](https://puco.ohio.gov/about-us).
 7. DNSC, “Data centers on the ballot,” November 4, 2026, [tools.dnsc.ai](https://tools.dnsc.ai/civic/data-centers-on-the-ballot/).
@@ -111,4 +111,4 @@ Last verified Dec. 2, 2026, against the bill text and both roll calls. If a fact
 
 ---
 
-Source: https://tools.dnsc.ai/civic/who-pays-for-the-data-center/ · Generated from the page on Dec 3, 2026
+Source: https://tools.dnsc.ai/civic/who-pays-for-the-data-center/ · Generated from the page on Dec 4, 2026
