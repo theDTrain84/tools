@@ -257,6 +257,10 @@
   {
    "word": "WRITE",
    "meaning": "Putting the whole ask in full sentences before you send it"
+  },
+  {
+   "word": "SHAPE",
+   "meaning": "The form you want the answer in: a list, a table, three sentences"
   }
  ]
 }
