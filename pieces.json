@@ -56,17 +56,18 @@
   },
   {
    "slug": "three-things-at-once",
-   "href": "stories/three-things-at-once/?v=20261202",
-   "title": "Attacks and outages on our digital systems are ongoing. This is the running record.",
+   "href": "stories/three-things-at-once/?v=20261211",
+   "title": "Keeping count of hacks and outages.",
    "line": "A running record of cyberattacks and outages hitting the systems people use, newest first, from each operator's own words or a named outlet.",
    "type": "piece",
    "section": "stories",
    "topic": "Outages",
    "date": "2026-11-18",
+   "updated": "2026-12-11",
    "status": "live",
    "featured": true,
    "share": "assets/share/three-things-at-once.jpg",
-   "preview": "assets/previews/three-things-at-once.jpg?v=20261202",
+   "preview": "assets/previews/three-things-at-once.jpg?v=20261211",
    "related": [
     "php2shell",
     "who-guards-the-pipes"
