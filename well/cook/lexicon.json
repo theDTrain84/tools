@@ -261,6 +261,10 @@
   {
    "word": "SHAPE",
    "meaning": "The form you want the answer in: a list, a table, three sentences"
+  },
+  {
+   "word": "SENSE",
+   "meaning": "The quick read that asks whether an answer fits what you already know"
   }
  ]
 }
