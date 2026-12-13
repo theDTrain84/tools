@@ -1,0 +1,269 @@
+{
+ "v": 1,
+ "track": "weekly",
+ "date": "2026-12-13",
+ "size": 11,
+ "g": [
+  "#PAGE##SAW#",
+  "LOGIN##ATOP",
+  "AWARDS#FORA",
+  "VETO#THEMED",
+  "ARE#PEAT###",
+  "###CRAZY###",
+  "###HOME#SPA",
+  "KINASE#STAR",
+  "IRON#REPORT",
+  "DING##RENTS",
+  "#SEE##ACES#"
+ ],
+ "a": [
+  [
+   "PAGE",
+   "One side of a sheet in a book"
+  ],
+  [
+   "SAW",
+   "Tool with teeth"
+  ],
+  [
+   "LOGIN",
+   "Name and password step"
+  ],
+  [
+   "ATOP",
+   "Sitting on"
+  ],
+  [
+   "AWARDS",
+   "NeurIPS named five Best Paper ___ on Dec. 8, at the opening of its 2026 conference",
+   {
+    "src": "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/"
+   }
+  ],
+  [
+   "FORA",
+   "Places for public talk, in the plural"
+  ],
+  [
+   "VETO",
+   "A president's no"
+  ],
+  [
+   "THEMED",
+   "Like a costume party with a dress code"
+  ],
+  [
+   "ARE",
+   "\"You ___ here\""
+  ],
+  [
+   "PEAT",
+   "Bog fuel"
+  ],
+  [
+   "CRAZY",
+   "Wildly busy, as a week"
+  ],
+  [
+   "HOME",
+   "Where the heart is"
+  ],
+  [
+   "SPA",
+   "Place for a massage"
+  ],
+  [
+   "KINASE",
+   "Kind of enzyme that switches proteins on and off. AlphaFold Kinome, introduced Dec. 10, predicts how they do it",
+   {
+    "src": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+   }
+  ],
+  [
+   "STAR",
+   "Twinkler in the night sky"
+  ],
+  [
+   "IRON",
+   "It presses a shirt flat"
+  ],
+  [
+   "REPORT",
+   "Anthropic's August Risk ___. A Dec. 10 update moved its rating of risk from automated AI research from \"low\" to \"uncertain\"",
+   {
+    "src": "https://www.anthropic.com/news/risk-report-updates"
+   }
+  ],
+  [
+   "DING",
+   "Small dent in a car door"
+  ],
+  [
+   "RENTS",
+   "Pays monthly for a place"
+  ],
+  [
+   "SEE",
+   "Use your eyes"
+  ],
+  [
+   "ACES",
+   "Top cards in the deck"
+  ]
+ ],
+ "d": [
+  [
+   "LAVA",
+   "What a volcano pours out"
+  ],
+  [
+   "KID",
+   "Young goat, or a child"
+  ],
+  [
+   "POWER",
+   "What an electric grid carries. On Dec. 11 Google DeepMind introduced two models that find ways to reroute it around bottlenecks",
+   {
+    "src": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+   }
+  ],
+  [
+   "IRIS",
+   "Colored ring of the eye"
+  ],
+  [
+   "AGATE",
+   "Banded stone, or a classic marble"
+  ],
+  [
+   "NONE",
+   "Not a single one"
+  ],
+  [
+   "GIRO",
+   "Italy's three week bike race, for short"
+  ],
+  [
+   "CHANGE",
+   "\"Agents of ___\": title of the House Judiciary subcommittee's Dec. 10 hearing on the state of AI policy",
+   {
+    "src": "https://judiciary.house.gov/committee-activity/hearings/agents-change-current-state-artificial-intelligence-policy"
+   }
+  ],
+  [
+   "END",
+   "Last page of a story"
+  ],
+  [
+   "PROS",
+   "The plus column, in a list of ___ and cons"
+  ],
+  [
+   "STEAMER",
+   "Pot for cooking dumplings"
+  ],
+  [
+   "HAZE",
+   "Thin fog on a hot day"
+  ],
+  [
+   "ERA",
+   "Long stretch of history"
+  ],
+  [
+   "SAFETY",
+   "\"AI ___ can't wait\": title of a Dec. 8 post on Microsoft's company blog",
+   {
+    "src": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+   }
+  ],
+  [
+   "SPEC",
+   "Detail on a blueprint, for short"
+  ],
+  [
+   "ATOM",
+   "Tiny building block of matter"
+  ],
+  [
+   "STONE",
+   "Skipped across a pond"
+  ],
+  [
+   "WORE",
+   "Had on"
+  ],
+  [
+   "PARTS",
+   "Pieces of a whole"
+  ],
+  [
+   "PAD",
+   "Stack of notepaper"
+  ],
+  [
+   "ARTS",
+   "Painting, music and dance, together"
+  ]
+ ],
+ "w": "REPORT",
+ "n": "One document this week changed a single word, and the word mattered. A lab moved one of its own risk ratings from low to uncertain and said why in plain terms. We read the update itself, find the sentence that moved, and keep the old word next to the new one.",
+ "sources": [
+  {
+   "title": "NeurIPS 2026 names five Best Paper Awards",
+   "url": "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Microsoft publishes a post titled \"AI safety can't wait\"",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "House Judiciary subcommittee hearing: Agents of Change: The Current State of Artificial Intelligence Policy",
+   "url": "https://judiciary.house.gov/committee-activity/hearings/agents-change-current-state-artificial-intelligence-policy",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Google DeepMind and EMBL-EBI introduce AlphaFold Kinome, with more than 150 million predictions across six species",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Anthropic updates two risk assessments from its August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Google DeepMind introduces CANOS-PST and CANOS-Switch for easing congestion on electric grids",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "date": "2026-12-11"
+  }
+ ],
+ "coming": [
+  {
+   "date": "2026-12-14",
+   "text": "Oracle posts its fiscal second quarter results after the market closes.",
+   "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+  },
+  {
+   "date": "2026-12-14",
+   "end": "2026-12-15",
+   "text": "The G20 leaders' summit meets in Doral, Florida.",
+   "url": "https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Accenture holds its first quarter fiscal 2027 earnings call at 8:00 a.m. Eastern.",
+   "url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Micron holds its fiscal first quarter earnings call at 2:30 p.m. Mountain time.",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+  }
+ ],
+ "checked": true,
+ "no": 11,
+ "cooked": "2026-12-13T17:00:45-0500"
+}
