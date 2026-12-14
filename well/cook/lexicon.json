@@ -265,6 +265,10 @@
   {
    "word": "SENSE",
    "meaning": "The quick read that asks whether an answer fits what you already know"
+  },
+  {
+   "word": "ORDER",
+   "meaning": "The steps of a job, numbered, in the sequence you want them done"
   }
  ]
 }
