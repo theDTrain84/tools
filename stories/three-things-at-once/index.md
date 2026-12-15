@@ -2,7 +2,7 @@
 
 ## Keeping count of hacks and outages.
 
-**Updated December 14, 2026. Newest on top.**
+**Updated December 15, 2026. Newest on top.**
 
 ### The record at a glance
 
@@ -12,7 +12,7 @@ This is the text of the graphic at the top of the page.
 - **Where each one stands:** Still open (at last report) **40**; Resolved (back, fixed or over) **43**; No word either way (not stated whether resolved) **54**.
   Counted from each entry's own sources. Still open means as of the latest report; the oldest is from Nov 16. No word either way is never counted as resolved.
 - **What kind:** Attack **70**; Called a cyber incident **29**; Rushed change **8**; Hidden dependency **6**; Cause not stated **24**.
-- **57** hit government or critical infrastructure (government, hospitals, air travel, energy, water). **12** describe AI used as the attacker's tool.
+- **57** hit government or critical infrastructure (government, hospitals, air travel, energy, water). **13** describe AI used as the attacker's tool.
 
 ### When each one began: one dot per incident, by week
 
@@ -60,7 +60,7 @@ Since the last update, December 11: **44** new. Since December 2: **76**. Since 
 - Added November 19, 2026: 3
 - First posted November 18, 2026: 21
 
-**How this page is kept.** An incident goes on only when the operator's own page or a named outlet carries it. Newest sits on top. Last updated December 14, 2026.
+**How this page is kept.** An incident goes on only when the operator's own page or a named outlet carries it. Newest sits on top. Last updated December 15, 2026.
 
 ## How to read the record: three things are happening to our digital systems at the same time.
 
@@ -100,7 +100,7 @@ For anyone who runs technology, all three come back to coordination: who knew wh
 - **Huntington Bancshares, Ohio, reported Dec 10.** A hacking group emailed the Columbus bank's executives claiming a "Tier-1 data breach." The bank said it has "launched an investigation in partnership with outside experts" and is "not aware of any impacts to our operations or customer accounts related to this report." The group's claim is unconfirmed. **Resolution not stated.** *Called a cyber incident; bank statement, via News 5 Cleveland* [185]
 - **HHAeXchange, home care software, Dec 9 to 11.** The home care billing, payroll and visit check platform found "unusual activity on a small number of our servers consistent with NemesIIS," the IIS flaw, took systems offline and suspended access. It said it saw no evidence customer data was compromised, and it applied a second Microsoft patch before restoring access. **Resolved Dec 11.** Access was restored at 1:49 p.m. Eastern, with some delays expected during recovery. [167] *Attack; company status page* [167]
 - **Athene, a retirement insurer, from Dec 9; filed Dec 14.** Athene told the SEC that "On December 9, 2026, the Company detected unauthorized activity," took certain systems offline and believes the access is contained. It expects the attacker reached personal information of "a substantial number of individuals," and says payments continue and it has seen no evidence that company or customer funds were lost. **Resolution not stated.** *Attack; SEC filing* [171]
-- **U.S. government web servers, through the IIS flaw, Dec 9 to 10; published Dec 11.** Infrawatch, a research firm, says a single actor it describes as Chinese speaking "established web-shell backdoors across 81 US government servers" in under 13 hours on Dec 9 to 10, through the NemesIIS flaw. It counts 65 government bodies (seven federal agencies, three courts, 10 state agencies and 45 local bodies) and full control of 31 servers, and names no victim. **Resolution not stated.** *Attack; research firm report* [177]
+- **U.S. government web servers, through the IIS flaw, Dec 9 to 10; published Dec 11.** Infrawatch, a research firm, says a single actor it describes as Chinese speaking "established web-shell backdoors across 81 US government servers" in under 13 hours on Dec 9 to 10, through the NemesIIS flaw. It counts 65 government bodies (seven federal agencies, three courts, 10 state agencies and 45 local bodies) and full control of 31 servers, and names no victim. Infrawatch writes, "The attack was AI-driven," and says it is "highly likely" the actor ran the break ins in parallel with ARTEX, which it calls "an AI-based Agentic Offensive Framework," carrying out "at least 928 individual tasks across 13 hours." That reading rests on the attacker's own records. WMUR, citing Reuters, reports that NASA, the Department of Energy and the U.S. Patent and Trademark Office were among nearly 80 federal, state and local agencies hit, and that "the extent of the intrusions remains unclear." On Dec 15, Sen. Bernie Sanders wrote that "an AI-powered cyberattack broke into nearly 80 U.S. government agencies" and that "Congress must PAUSE advanced AI and BAN superintelligence NOW." The count in the firm's report is of servers, 81 of them, and seven of the 65 bodies it lists are federal agencies. **Resolution not stated.** *Attack · AI as the attacker's tool; research firm report; reported, WMUR citing Reuters; a senator's post* [177, 207, 208]
 - **MyChart patient portals, UC Health in Cincinnati among them, from Dec 9.** Several health systems took MyChart and other patient services offline while patching or isolating systems over NemesIIS and related Microsoft flaws, healthsystemCIO reports, adding that "the reports do not establish NemesIIS as the cause of every disruption." At UC Health in Cincinnati, the whole MyChart service, records, test results and scheduling among it, was still down Dec 14, WLWT reported. **Still open as of Dec 14.** UC Health's MyChart was still unavailable after more than three days, WLWT reported. [183] *Called a cyber incident; reported, healthsystemCIO and WLWT* [182, 183]
 - **Finzly, a bank payments provider, from Dec 8.** A service outage at Finzly caused payment delays and failures at numerous banks, crypto exchanges and other financial companies, Fintech Business Weekly reports, citing multiple sources. One bank blamed a "security incident" at an unnamed payments provider that the outlet says "appears to be Finzly." **Resolution not stated.** *Called a cyber incident; reported, Fintech Business Weekly* [163]
 - **PortX, a banking connector, and Mercury accounts at Choice Bank, Dec 7 to 9.** Citing emails it reviewed, Fintech Business Weekly reports that PortX found suspicious activity on Dec 7, "contained and removed the unauthorized access from its environment at 4:00am PT" on Dec 8 and had its core systems back by Dec 9. Wires, mailed checks and some transfers were delayed for Mercury accounts held at Choice Bank. **Still open as of Dec 9.** Core systems were back and customer access was still being restored. [163] *Attack; reported, Fintech Business Weekly and The Next Web* [163, 164]
@@ -1295,11 +1295,13 @@ One disclosure: Mise runs on Anthropic's Claude, and two brief Anthropic entries
 204. Ohio Auditor of State, [home page notice on eServices](https://www.ohioauditor.gov/) date not shown, read Dec 14, 2026.
 205. Monadnock Community Hospital, ["Message from MCH 12/11" and "Current Service Availability"](https://monadnockcommunityhospital.com/) updated Dec 11, 2026, read Dec 14, 2026.
 206. Office of the Governor of Maryland, ["Governor Moore Declares State of Emergency to Protect Marylanders Against Recent AI-Driven Cyber Incidents,"](https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc) Dec 11, 2026, read Dec 14, 2026.
+207. WMUR, ["NASA among roughly 80 federal, state agencies hit by AI-assisted cyberattack, reports say,"](https://www.wmur.com/article/nasa-agencies-hit-by-ai-assisted-cyberattacks/74696802) updated Dec 14, 2026, read Dec 15, 2026.
+208. U.S. Senator Bernie Sanders, [post on Facebook, read as posted there; the link goes to his page,](https://www.facebook.com/senatorsanders) Dec 15, 2026, read Dec 15, 2026.
 
 Authors: **Dustin Nimmo**, Mise and Muse. [DNSC](https://dnsc.ai), from the public record. Questions or a correction? [Ask us](https://dnsc.ai/#contact).
 
-Posted November 18, 2026 · Revised November 19, November 27, December 1 and December 2, 2026: entries added, and the page set newest first · Revised December 11, 2026: a shorter headline; a count at the top of where each entry stands: still open, resolved, or no word either way; and 32 entries added · Revised December 14, 2026, 10:09 PM: 44 entries added, and where nine earlier entries stand brought up to date.
+Posted November 18, 2026 · Revised November 19, November 27, December 1 and December 2, 2026: entries added, and the page set newest first · Revised December 11, 2026: a shorter headline; a count at the top of where each entry stands: still open, resolved, or no word either way; and 32 entries added · Revised December 14, 2026: 44 entries added, and where nine earlier entries stand brought up to date · Revised December 15, 2026, 6:32 PM: one entry, the break in to U.S. government web servers, marked as AI in its source's own words, with a senator's statement about it and what the reporting does and does not say.
 
 ---
 
-Source: https://tools.dnsc.ai/stories/three-things-at-once/ · Generated from the page on December 14, 2026
+Source: https://tools.dnsc.ai/stories/three-things-at-once/ · Generated from the page on December 15, 2026
