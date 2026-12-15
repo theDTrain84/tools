@@ -487,7 +487,7 @@ card.addEventListener('mouseenter',run);card.addEventListener('focus',run);new M
   function render(data){
     const list=(data&&Array.isArray(data.pieces)?data.pieces:[]).filter(p=>p&&p.slug&&p.title&&p.href&&(p.section==='games'||HEAD[p.section]));
     if(!list.length)return;
-    const order=list.map((p,i)=>[p,i]).sort((x,y)=>(y[0].date||'').localeCompare(x[0].date||'')||x[1]-y[1]).map(x=>x[0]);
+    const order=list.map((p,i)=>[p,i]).sort((x,y)=>(y[0].updated||y[0].date||'').localeCompare(x[0].updated||x[0].date||'')||x[1]-y[1]).map(x=>x[0]);
     const statics=new Map();document.querySelectorAll('a.shot[href]').forEach(a=>{const h=a.getAttribute('href');if(!statics.has(h))statics.set(h,a);});
     // plan every section before touching the page
     const plan=[];
