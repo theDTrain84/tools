@@ -269,6 +269,10 @@
   {
    "word": "ORDER",
    "meaning": "The steps of a job, numbered, in the sequence you want them done"
+  },
+  {
+   "word": "TRACE",
+   "meaning": "To follow a fact back to the dated page it came from before you use it"
   }
  ]
 }
