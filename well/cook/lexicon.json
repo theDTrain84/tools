@@ -277,6 +277,10 @@
   {
    "word": "STAGE",
    "meaning": "One part of a bigger job, finished and checked before the next part starts"
+  },
+  {
+   "word": "LEVEL",
+   "meaning": "How much the reader already knows, said in the ask so the answer fits"
   }
  ]
 }
