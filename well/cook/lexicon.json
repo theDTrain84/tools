@@ -281,6 +281,10 @@
   {
    "word": "LEVEL",
    "meaning": "How much the reader already knows, said in the ask so the answer fits"
+  },
+  {
+   "word": "TASTE",
+   "meaning": "Your own sense of what good looks like, shown to the AI with an example you love"
   }
  ]
 }
