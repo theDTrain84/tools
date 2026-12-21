@@ -285,6 +285,10 @@
   {
    "word": "TASTE",
    "meaning": "Your own sense of what good looks like, shown to the AI with an example you love"
+  },
+  {
+   "word": "PASTE",
+   "meaning": "To drop the real text into the chat so the AI works from what is in front of it"
   }
  ]
 }
