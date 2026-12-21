@@ -1,0 +1,232 @@
+{
+ "v": 1,
+ "track": "weekly",
+ "date": "2026-12-20",
+ "size": 11,
+ "g": [
+  "#PESO##HOP#",
+  "HUMAN##EVEN",
+  "APPLES#LANE",
+  "LITE#WHILST",
+  "FLY#BEAU###",
+  "###REALM###",
+  "###ALTO#THE",
+  "AWHILE#ORAL",
+  "SEAS#ROBOTS",
+  "HIRE##LEVEE",
+  "#RED##DYES#"
+ ],
+ "a": [
+  [
+   "PESO",
+   "Coin of Mexico"
+  ],
+  [
+   "HOP",
+   "Small jump on one foot"
+  ],
+  [
+   "HUMAN",
+   "\"Measuring ___ oversight of agent-mediated AI research,\" from the title of a study OpenAI published Dec. 18",
+   {
+    "src": "https://openai.com/index/human-oversight-of-ai-research/"
+   }
+  ],
+  [
+   "EVEN",
+   "Two, four, six or eight"
+  ],
+  [
+   "APPLES",
+   "Cider fruit"
+  ],
+  [
+   "LANE",
+   "Narrow road, or a stripe of the highway"
+  ],
+  [
+   "LITE",
+   "Lower in calories, on a label"
+  ],
+  [
+   "WHILST",
+   "While, to a Londoner"
+  ],
+  [
+   "FLY",
+   "Travel by air"
+  ],
+  [
+   "BEAU",
+   "Sweetheart, in an old novel"
+  ],
+  [
+   "REALM",
+   "Kingdom"
+  ],
+  [
+   "ALTO",
+   "Choir voice below soprano"
+  ],
+  [
+   "THE",
+   "Most common word in English"
+  ],
+  [
+   "AWHILE",
+   "For a bit"
+  ],
+  [
+   "ORAL",
+   "Spoken aloud"
+  ],
+  [
+   "SEAS",
+   "The seven ___"
+  ],
+  [
+   "ROBOTS",
+   "The Model Hardware Standard, a way for AI agents to safely operate physical devices, is being extended to equipment \"from sensors to ___,\" Anthropic and Arm said Dec. 16",
+   {
+    "src": "https://www.anthropic.com/news/model-hardware-standard-arm"
+   }
+  ],
+  [
+   "HIRE",
+   "Bring on to the team"
+  ],
+  [
+   "LEVEE",
+   "Riverbank wall that holds back a flood"
+  ],
+  [
+   "RED",
+   "Color of holly berries"
+  ],
+  [
+   "DYES",
+   "Colors a batch of wool"
+  ]
+ ],
+ "d": [
+  [
+   "HALF",
+   "Codex disclosed \"just under ___\" of the decisions it made in its final answer, the Dec. 18 OpenAI study found",
+   {
+    "src": "https://openai.com/index/human-oversight-of-ai-research/"
+   }
+  ],
+  [
+   "ASH",
+   "What a fire leaves in the hearth"
+  ],
+  [
+   "PUPIL",
+   "Student, or the dark center of the eye"
+  ],
+  [
+   "WEIR",
+   "Low dam across a stream"
+  ],
+  [
+   "EMPTY",
+   "Like a stocking before morning"
+  ],
+  [
+   "HARE",
+   "The tortoise's rival"
+  ],
+  [
+   "SALE",
+   "Sign in a shop window after the holidays"
+  ],
+  [
+   "RAISED",
+   "Lifted, like a glass in a toast"
+  ],
+  [
+   "ONE",
+   "A partridge count"
+  ],
+  [
+   "BELL",
+   "It rings from a steeple"
+  ],
+  [
+   "SWEATER",
+   "Warm knit, sometimes ugly on purpose in December"
+  ],
+  [
+   "HALO",
+   "Ring of light over an angel"
+  ],
+  [
+   "OLD",
+   "\"Auld,\" in the New Year's song"
+  ],
+  [
+   "HELIUM",
+   "Google's Gemini ___, introduced Dec. 18 and \"built for high-frequency workflows and tool calls\"; it shares its name with the gas in a party balloon",
+   {
+    "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   }
+  ],
+  [
+   "OBEY",
+   "Follow the rules"
+  ],
+  [
+   "OVAL",
+   "Shape of a running track"
+  ],
+  [
+   "TROVE",
+   "Treasure ___"
+  ],
+  [
+   "PENS",
+   "They sign the holiday cards"
+  ],
+  [
+   "HATES",
+   "Can't stand"
+  ],
+  [
+   "NET",
+   "It catches a fish, or a goal"
+  ],
+  [
+   "ELSE",
+   "\"Anything ___?\""
+  ]
+ ],
+ "w": "HELIUM",
+ "n": "A quiet week before the holiday still held a useful habit. One lab measured how much of an agent's own decision making reached the person reading its final answer, and published the number. We ask the same of any tool we hand work to: show the choices you made, and we will read them.",
+ "sources": [
+  {
+   "title": "Anthropic, HHMI Janelia and Arm extend the Model Hardware Standard for AI agents that operate physical devices",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Google introduces Gemini Helium, a model for high-frequency workflows and tool calls",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "OpenAI publishes a study measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "date": "2026-12-18"
+  }
+ ],
+ "coming": [
+  {
+   "date": "2026-12-21",
+   "text": "Anthropic joins the Nasdaq-100 before the market opens.",
+   "url": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution"
+  }
+ ],
+ "checked": true,
+ "no": 12,
+ "cooked": "2026-12-20T20:44:22-0500"
+}
