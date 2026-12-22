@@ -289,6 +289,10 @@
   {
    "word": "PASTE",
    "meaning": "To drop the real text into the chat so the AI works from what is in front of it"
+  },
+  {
+   "word": "LABEL",
+   "meaning": "A short name on each part of your ask, so the AI can tell the notes from the task"
   }
  ]
 }
