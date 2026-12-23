@@ -293,6 +293,10 @@
   {
    "word": "LABEL",
    "meaning": "A short name on each part of your ask, so the AI can tell the notes from the task"
+  },
+  {
+   "word": "SPLIT",
+   "meaning": "To give each job its own chat, so the notes from one do not leak into the next"
   }
  ]
 }
