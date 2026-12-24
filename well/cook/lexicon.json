@@ -297,6 +297,10 @@
   {
    "word": "SPLIT",
    "meaning": "To give each job its own chat, so the notes from one do not leak into the next"
+  },
+  {
+   "word": "TITLE",
+   "meaning": "A plain name on a chat or a file, so you can find it again next week"
   }
  ]
 }
