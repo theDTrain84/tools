@@ -301,6 +301,10 @@
   {
    "word": "TITLE",
    "meaning": "A plain name on a chat or a file, so you can find it again next week"
+  },
+  {
+   "word": "TWICE",
+   "meaning": "To ask the same question a second time in a fresh chat, and check wherever the two answers differ"
   }
  ]
 }
