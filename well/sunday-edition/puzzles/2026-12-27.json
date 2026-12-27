@@ -1,0 +1,261 @@
+{
+ "v": 1,
+ "track": "weekly",
+ "date": "2026-12-27",
+ "size": 11,
+ "g": [
+  "#VETS##ASH#",
+  "CANOE##CHEF",
+  "AGENTS#COIL",
+  "SUMS#POETRY",
+  "KEY#HIPS###",
+  "###SINUS###",
+  "###ADDS#THE",
+  "DUFFEL#TROY",
+  "ISLE#EUROPE",
+  "MEAT##SAVED",
+  "#SPY##EYES#"
+ ],
+ "a": [
+  [
+   "VETS",
+   "Animal doctors, for short"
+  ],
+  [
+   "ASH",
+   "What a fire leaves in the hearth"
+  ],
+  [
+   "CANOE",
+   "Slim boat moved with a paddle"
+  ],
+  [
+   "CHEF",
+   "Head of the kitchen"
+  ],
+  [
+   "AGENTS",
+   "OpenAI's Dec. 22 update says its large team research came back with a limit of 64 of these AI workers at a time",
+   {
+    "src": "https://openai.com/index/openai-safety-cases-update/"
+   }
+  ],
+  [
+   "COIL",
+   "A spring, or a garden hose wound up"
+  ],
+  [
+   "SUMS",
+   "Totals at the bottom of the column"
+  ],
+  [
+   "POETRY",
+   "What a team of AI workers began writing in the middle of a chip software job, an OpenAI report dated Dec. 23 says",
+   {
+    "src": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+   }
+  ],
+  [
+   "KEY",
+   "It opens the front door"
+  ],
+  [
+   "HIPS",
+   "Where a hula hoop spins"
+  ],
+  [
+   "SINUS",
+   "It gets stuffy with a winter cold"
+  ],
+  [
+   "ADDS",
+   "Does the first kind of arithmetic"
+  ],
+  [
+   "THE",
+   "Most common word in English"
+  ],
+  [
+   "DUFFEL",
+   "Soft bag for a weekend trip"
+  ],
+  [
+   "TROY",
+   "City of the wooden horse"
+  ],
+  [
+   "ISLE",
+   "Small island"
+  ],
+  [
+   "EUROPE",
+   "\"Horizon ___,\" the program behind the robotics project GRAIL. The European AI Office presented its members' findings on Dec. 23",
+   {
+    "src": "https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics"
+   }
+  ],
+  [
+   "MEAT",
+   "The butcher's trade"
+  ],
+  [
+   "SAVED",
+   "Put away for later, like leftovers"
+  ],
+  [
+   "SPY",
+   "Secret watcher"
+  ],
+  [
+   "EYES",
+   "A snowman's are often coal"
+  ]
+ ],
+ "d": [
+  [
+   "CASK",
+   "Barrel for aging cider"
+  ],
+  [
+   "DIM",
+   "Turn the lights low"
+  ],
+  [
+   "VAGUE",
+   "Short on detail"
+  ],
+  [
+   "USES",
+   "Things a tool is good for"
+  ],
+  [
+   "ENEMY",
+   "The other side in a snowball fight, for an afternoon"
+  ],
+  [
+   "FLAP",
+   "What seals an envelope"
+  ],
+  [
+   "TONS",
+   "A whole lot"
+  ],
+  [
+   "SAFETY",
+   "OpenAI's Dec. 22 update says its research jobs must be covered by an approved \"___ case\" before they can run",
+   {
+    "src": "https://openai.com/index/openai-safety-cases-update/"
+   }
+  ],
+  [
+   "SET",
+   "Lay the table"
+  ],
+  [
+   "HIDE",
+   "Tuck a gift out of sight"
+  ],
+  [
+   "SPINDLE",
+   "Thin rod that thread winds onto"
+  ],
+  [
+   "OPUS",
+   "Claude ___ 5.6, one of two models Anthropic introduced on Dec. 21, alongside Sonnet 5.6",
+   {
+    "src": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   }
+  ],
+  [
+   "USE",
+   "Put to work. Anthropic's Dec. 21 post says it held a new model for 14 days before staff could ___ it for research that makes the next model more capable",
+   {
+    "src": "https://www.anthropic.com/news/piloting-a-speed-limit"
+   }
+  ],
+  [
+   "ACCESS",
+   "Partial internet ___: what an employee gave a team of AI workers without the required approvals, OpenAI's Dec. 23 report says",
+   {
+    "src": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+   }
+  ],
+  [
+   "TRAY",
+   "It carries the cookies from the oven"
+  ],
+  [
+   "SHOT",
+   "A try at the basket"
+  ],
+  [
+   "TROVE",
+   "Treasure ___"
+  ],
+  [
+   "HEIR",
+   "One in line to inherit"
+  ],
+  [
+   "HOPES",
+   "Wishes for the new year"
+  ],
+  [
+   "FLY",
+   "Travel by air"
+  ],
+  [
+   "EYED",
+   "Looked over"
+  ]
+ ],
+ "w": "POETRY",
+ "n": "A team of agents on a software job turned to poetry and music, and the lab that ran them wrote down how it happened and what it changed. The same week, labs described waiting periods and written safety cases that come before new work runs. We carry that habit into small jobs too: decide what a helper may reach before it starts, and look in while it works.",
+ "sources": [
+  {
+   "title": "OpenAI reports on a team of agents that made art during a software job, and the pause that followed an access mistake",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "OpenAI updates its approach to written safety cases for research, with a limit on large teams of agents",
+   "url": "https://openai.com/index/openai-safety-cases-update/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Anthropic reports on a pilot 14 day waiting period before a new model is used to build the next one",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "The European AI Office presents expert findings on frontier robotics",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics",
+   "date": "2026-12-23"
+  }
+ ],
+ "coming": [
+  {
+   "date": "2027-01-01",
+   "text": "In Colorado, developers of automated decision tools must begin giving the businesses that deploy them technical documentation.",
+   "url": "https://leg.colorado.gov/bills/sb26-189"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Colorado's requirements for operators of conversational AI services take effect.",
+   "url": "https://leg.colorado.gov/bills/hb26-1263"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Washington's law regulating AI companion chatbots takes effect.",
+   "url": "https://app.leg.wa.gov/billsummary?BillNumber=2225&Year=2025"
+  }
+ ],
+ "checked": true,
+ "no": 13,
+ "cooked": "2026-12-27T16:49:30-0500"
+}
