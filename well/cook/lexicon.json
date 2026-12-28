@@ -305,6 +305,10 @@
   {
    "word": "TWICE",
    "meaning": "To ask the same question a second time in a fresh chat, and check wherever the two answers differ"
+  },
+  {
+   "word": "EXACT",
+   "meaning": "The real number, name or date, given to the AI so it has nothing to guess"
   }
  ]
 }
