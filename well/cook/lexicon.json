@@ -309,6 +309,10 @@
   {
    "word": "EXACT",
    "meaning": "The real number, name or date, given to the AI so it has nothing to guess"
+  },
+  {
+   "word": "THINK",
+   "meaning": "To have the AI work a hard question through step by step before it gives the answer"
   }
  ]
 }
