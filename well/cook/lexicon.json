@@ -317,6 +317,10 @@
   {
    "word": "RANGE",
    "meaning": "The low end and the high end of an estimate, asked for so one number does not pass for certainty"
+  },
+  {
+   "word": "FACTS",
+   "meaning": "What is known to be true, kept apart from guesses; ask an AI to mark which is which in its answer"
   }
  ]
 }
